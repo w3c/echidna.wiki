@@ -5,4 +5,8 @@
 ### Publication steps outputs:
 
 - status
+  - pending
+  - ok
+  - failure
+  - error
 - error
