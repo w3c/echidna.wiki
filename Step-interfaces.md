@@ -6,22 +6,39 @@
   - Outputs:
     - Status: ok, error
     - Errors
-2. Specberus
+
+2. [Specberus](http://www.w3.org/2014/10/pubrules/)
   - Inputs:
     - URL to check
     - Profile?
   - Outputs:
     - Status: ok, failure, error
     - Errors
+
 3. Publication
-  - Inputs:
-  - Document metadata
-
-### Publication steps outputs:
-
-- status
-  - pending
-  - ok
-  - failure
-  - error
-- error
+  1. Install on TR under /TR/[year]/WD-[shortname]-[yyyymmdd]/ with CVS
+    - Inputs:
+      - Document temporary location
+      - Final destination under TR
+    - Status: ok, error
+    - Errors
+  2. Add entries to the DB
+    - Inputs:
+      - Document metadata
+    - Outputs:
+      - Status: ok, error
+      - Errors
+  3. Generate shortlink
+    - Inputs:
+      - URL in TR
+      - Shortname
+    - Outputs:
+      - Status: ok, error
+      - Errors
+  4. Generate CfE reminders
+    - Inputs:
+      - None?
+    - Outputs:
+      - Status: ok, error
+      - Errors
+  5. Send notifications?
