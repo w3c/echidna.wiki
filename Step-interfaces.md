@@ -15,15 +15,16 @@
     - Status: ok, failure, error
     - Errors
 
-3. Publication
-  1. Get metadata
-    - Inputs:
-      - Document temporary location
-    - Outputs:
-      - Status: ok, error
-      - Document metadata
-      - Errors
-  2. Install on TR under /TR/[year]/WD-[shortname]-[yyyymmdd]/ with CVS
+4. Get metadata
+  - Inputs:
+    - Document temporary location
+  - Outputs:
+    - Status: ok, error
+    - Document metadata
+    - Errors
+
+5. Publication
+  1. Install on TR under /TR/[year]/WD-[shortname]-[yyyymmdd]/ with CVS
     - Inputs:
       - Document temporary location
       - Final destination under TR
