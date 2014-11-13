@@ -20,14 +20,23 @@
     - Inputs:
       - Document temporary location
       - Final destination under TR
-    - Status: ok, error
-    - Errors
-  2. Add entries to the DB
-    - Inputs:
-      - Document metadata
     - Outputs:
       - Status: ok, error
       - Errors
+  2. Add entries to the DB
+    2.1 Get metadata
+    - Inputs:
+      - Document temporary location
+    - Outputs:
+      - Status: ok, error
+      - Document metadata
+      - Errors
+    2.2 Create a new specVersion
+      - Inputs:
+        - Document metadata
+      - Outputs:
+        - Status: ok, error
+        - Errors
   3. Generate shortlink
     - Inputs:
       - URL in TR
