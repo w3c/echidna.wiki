@@ -3,7 +3,7 @@
 [Specberus](https://github.com/w3c/specberus) is the new *pubrules* checker.
 
 #### Can I check my document against Specberus before I attempt to publish?
-In fact, you are encouraged to do that. That way, you might save yourself some time re-submitting the same document for publication over and over again. It will also spare the public mailing list ([<code>public-tr-notifications@w3.org</code>](mailto:public-tr-notifications@w3.org)) some noise, as every failed attempt to published is reported there.
+In fact, you are encouraged to do that. That way, you might save yourself some time re-submitting the same document for publication over and over again. It will also spare the public mailing list ([<code>public-tr-notifications@w3.org</code>](mailto:public-tr-notifications@w3.org)) some noise, as every failed attempt to publish is reported there.
 
 #### So, where is Specberus?
 [<code>http://www.w3.org/2014/10/pubrules/</code>](http://www.w3.org/2014/10/pubrules/)
