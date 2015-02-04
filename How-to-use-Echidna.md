@@ -34,8 +34,8 @@ GET http://labs.w3.org/echidna/api/status?id=<id>
 ```
 
 # Current limitations
-- only simple Working Drafts
+- only simple Working Drafts (**no** FPWD, LC, CR, PR, or REC)
 - only HTML5 documents
-- no multiple deliverers
+- no multiple deliverers (no joint Working Groups deliverables)
 - only normative documents
 - only documents published under the August 1, 2014 process document
