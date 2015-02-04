@@ -1,11 +1,34 @@
-# Can I publish an <abbr title="First public working draft">FPWD</abbr> with Echidna? A <abbr title="Working group note">WG-NOTE</abbr>? A <abbr title="Recommendation">REC</abbr>?
+### What's the difference between *Echidna* and *Specberus*?
+[Echidna](https://github.com/w3c/echidna) is the central piece of software of this new publication system at <abbr title="World Wide Web Consortium">W3C</abbr>. We sometimes call it the &ldquo;orchestrator&rdquo;.  
+[Specberus](https://github.com/w3c/specberus) is the new *pubrules* checker.
 
-No. At this early stage, Echidna can handle only <abbr title="Working draft">WD</abbr>s. The system will be extended to support other types of specs soon. The FPWD still has to be published *manually*, but after that, subsequent revisions of the draft can be submitted to Echidna.
+### Can I check my document against Specberus before I attempt to publish?
+In fact, you are encouraged to do that. That way, you might save yourself some time re-submitting the same document for publication over and over again. It will also spare the public mailing list ([<code>public-tr-notifications@w3.org</code>](mailto:public-tr-notifications@w3.org)) some noise, as every failed attempt to published is reported there.
 
-# Can I publish documents that are *not* HTML5?
+### So, where is Specberus?
+[<code>http://www.w3.org/2014/10/pubrules/</code>](http://www.w3.org/2014/10/pubrules/)
 
-No.
+### Can I publish a <abbr title="First public working draft">FPWD</abbr> with Echidna? A <abbr title="Working group note">WG-NOTE</abbr>? A <abbr title="Recommendation">REC</abbr>?
+No, no and no. At this early stage, Echidna can handle only <abbr title="Working draft">WD</abbr>s. The system will be extended to support other types of specs soon. The FPWD still has to be published *manually*, but after that, subsequent revisions of the draft can be submitted to Echidna.
 
-# What can I do with the software of Echidna and Specberus? Is it open source?
+### Can I publish a document that is written in HTML 4.01?
+No. Only HTML5 documents are supported.
 
-Both projects are open source.
+### What can I do with the software of Echidna and Specberus? Is it open source?
+Both projects are copyright W3C. Both are also open source, released under the MIT license. You are free to fork, use and share, under the terms of that license.
+
+### I found a bug. What shall I do?
+You can send a bug report to [<code>public-pubrules-comments@w3.org</code>](mailto:public-pubrules-comments@w3.org).  
+You can also file a new issue [for Echidna](https://github.com/w3c/echidna/issues/new), or [for Specberus](https://github.com/w3c/specberus/issues/new), depending on the piece that is affected.  
+Forking a project and submitting a <abbr title="Pull request">PR</abbr> to fix the bug you found will make you sleep much better.
+
+### I have great ideas to improve this automated publication workflow? Who will listen?
+[We will](mailto:public-pubrules-comments@w3.org).
+
+### These things have weird names. What do they mean, and how are they pronounced?
+Specberus (*spĕk′bər-əs*) was born first. Legend has it that it's a portmanteau of &ldquo;specification&rdquo; and &ldquo;Cerberus&rdquo; (the mythical dog). However, only [@darobin](https://github.com/darobin) knows for sure.  
+Echidna (*ĭ-kĭd′nə*) oversees and controls Specberus and the other pieces of the process, and because of that it is named after Cerberus' mother.
+
+### Who created this outstanding piece of engineering?
+The people at W3C, with the help of a few close collaborators.  
+Check the *contributors* graphs [for Echidna](https://github.com/w3c/echidna/graphs/contributors) and [for Specberus](https://github.com/w3c/specberus/graphs/contributors) for more details.
