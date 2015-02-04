@@ -2,4 +2,5 @@
   * [[Global workflow]]
   * [[Step interfaces]]
   * [[Token creation]]
+  * [[How to use Echidna]]
   * [[FAQ]]
