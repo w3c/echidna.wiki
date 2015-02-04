@@ -11,8 +11,8 @@ In fact, you are encouraged to do that. That way, you might save yourself some t
 #### Can I publish a <abbr title="First public working draft">FPWD</abbr> with Echidna? A <abbr title="Working group note">WG-NOTE</abbr>? A <abbr title="Recommendation">REC</abbr>?
 No, no and no. At this early stage, Echidna can handle only <abbr title="Working draft">WD</abbr>s. The system will be extended to support other types of specs soon. The FPWD still has to be published *manually*, but after that, subsequent revisions of the draft can be submitted to Echidna.
 
-#### Can I publish a document that is written in HTML 4.01?
-No. Only HTML5 documents are supported.
+#### Can I publish a document that is written in HTML 4.01 or XHTML 1.x?
+No. Only HTML5 documents are supported (both HTML and XML syntax).
 
 #### What can I do with the software of Echidna and Specberus? Is it open source?
 Both projects are copyright W3C. Both are also open source, released under the MIT license. You are free to fork, use and share, under the terms of that license.
