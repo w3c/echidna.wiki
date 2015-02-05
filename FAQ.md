@@ -25,6 +25,9 @@ Forking a project and submitting a <abbr title="Pull request">PR</abbr> to fix t
 #### I have great ideas to improve this system. Who will listen?
 [We will](mailto:public-pubrules-comments@w3.org).
 
+#### I'm calling Echidna from my web site. Why does it fail?
+If you're invoking the Echidna API from a web application (as opposed to calling from a backend, eg a GitHub hook), your requests will fail because of the [same-origin policy](https://en.wikipedia.org/wiki/Same-origin_policy). Please [contact us](mailto:public-pubrules-comments@w3.org) to have your host added to our [list of permitted clients](https://github.com/w3c/echidna/blob/master/config.js.example#L20).
+
 #### These things have weird names. What do they mean, and how are they pronounced?
 Specberus (*spĕk′bər-əs*) was born first. Legend has it that it's a portmanteau of &ldquo;specification&rdquo; and &ldquo;Cerberus&rdquo; (the mythical dog). However, only [@darobin](https://github.com/darobin) knows for sure.  
 Echidna (*ĭ-kĭd′nə*) oversees and controls Specberus and the other pieces of the process, and because of that it is named after Cerberus' mother.
