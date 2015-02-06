@@ -5,11 +5,13 @@ Echidna will automatically fetch the _source of the specification_ link given du
 
 ## Staged HTML5 document
 
-Your specification doesn't make use of additional resources, ie no images or external style sheets. Only the HTML document will get published.
+When your specification doesn't make use of additional resources, ie no images or external style sheets, and is ready to be published.
+
+Only the HTML document will get published if the checkers are happy.
 
 ## Manifest file
 
-Your specification does make use of additional resources, ie images or external style sheets. Echidna is expected to download all of the additional resources and publish them as well.
+When your specification does make use of additional resources, ie images or external style sheets. Echidna is expected to download all of the additional resources listed in the manifest and publish them all.
 
 The syntax of that file is as follows, in order:
 - lines starting with '#' will be ignored
@@ -23,9 +25,11 @@ contains a space. The syntax of that line is as follows:
 
 `<relative link> <type>`
 
-Echidna will then invoke the spec-generator with the link, the type, and today's date. Note that, at the moment at least, the link itself needs to contain both `shortName` and `specStatus` parameters as well.
+Echidna will then invoke the spec-generator with the link, the type, and today's date.
 
-Here is a simple manifest file that will trigger the spec-generator with respec:
+Note that, at the moment at least, the link itself needs to contain both `shortName` and `specStatus` parameters as well when using respec.
+
+Here is a simple manifest line that will trigger the spec-generator with respec:
 
 `index.html?specStatus=WD;shortName=frame-timing respec`
 
