@@ -6,4 +6,4 @@ To start using the system, you will need at the very least to [[have a token for
 
 Once you obtained a token, you're ready to [[use Echidna|How to use Echidna]].
 
-In case of doubts, there is also a handy [[FAQ|FAQ]]. Contact the team if your question isn't addressed there or ask your question #pub.
+In case of doubts, there is also a handy [[FAQ|FAQ]]. Contact your team contact if your question isn't addressed there or ask your question IRC, channel #pub.
