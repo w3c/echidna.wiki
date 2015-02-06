@@ -1,6 +1,6 @@
 # Token
 
-To use the automated publication workflow system, you first need to get a token associated with a specification. Only team contacts can [generate tokens](https://github.com/w3c/echidna/wiki/Token-creation). 
+To use the automated publication workflow system, you first need to get a token associated with a specification. Ask your team contact to [generate a token](https://github.com/w3c/echidna/wiki/Token-creation) for your specification. 
 
 # Check your document using Specberus
 
