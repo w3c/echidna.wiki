@@ -1,24 +1,24 @@
-## **[WORK IN PROGRESS -- DO NOT EDIT]**
+# /!\ WORK IN PROGRESS -- DO NOT EDIT /!\
 
-### JavaScript Filenames
+## JavaScript Filenames
 
 - Filenames must be lowercase.
 - Words are separated by a dash `-`
 
-**Examples**
+### Examples
 
 ```
 // Good
 my-file.js
 ```
 
-### Line length
+## Line length
 
 - Avoid lines longer than 80 characters.
 - Exception can be made for long strings or comments.
 - When breaking a line, place the break after an operator, not before.
 
-**Examples**
+### Examples
 
 ```js
 // Good
@@ -30,36 +30,37 @@ foo()
 + bar();
 ```
 
-**Rationale**
+### Rationale
 
 - Short lines are more readable that long lines.
 - This also allows for screen splitting edition without scrolling horizontally.
 - A break after an operator decreases the likelihood that a copy-paste error will be masked by semicolon insertion.
 
-### Strictness
+## Strictness
 
 - Always use the [strict mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode)
 - Always start a file with `'use strict';` on the very first line unless there is block comment at line 1. In that case, leave a blank between the block comment and the strict mode statement.
 
-**Rationale**
+### Rationale
 
 - Strict mode helps detecting numerous bugs, such as a leaked variable.
 
-### Indentation
+## Indentation
 
 - The unit of indentation is 2 spaces.
 - Use spaces instead of tabs.
 
-**Rationale:**
+### Rationale
+
 - This leaves more room for the 80-char limit.
 - The performance overhead of the 2 spaces is not relevant.
 
-### Comments
+## Comments
 
 - Use inline comments for meaningful explanations.
 - Use block comments for formal documentation (and only for that)
 
-### Variable declarations
+## Variable declarations
 
 - Use of global variables should be avoided.
 - All variables must be declared before used.
@@ -67,7 +68,7 @@ foo()
 - Declare one variable per line, in alphabetical order if possible.
 - Start each statement with `var`.
 
-**Examples**
+### Examples
 
 ```js
 // Good
@@ -80,11 +81,11 @@ var foo = 'bar'
 ;
 ```
 
-**Rationale**
+### Rationale
 
 - Declaring variables helps to detect undeclared variables that may become implied globals.
 
-### Block statements
+## Block statements
 
 - Opening braces go on the same line as the statement.
 - Insert one space before the opening curly brace.
@@ -112,14 +113,13 @@ function ()
   /* ... */
 }
 
-
 // Bad
 if(foo){
   /* ... */
 }
 ```
 
-### Function declarations
+## Function declarations
 
 - All functions should be declared before they are used.
 - Inner functions should follow the var statements.
@@ -129,7 +129,7 @@ if(foo){
 - Closures should be named, as it produces better stack traces.
 - Short closures with a single statement can be one-liners as long as the max line length is respected.
 
-**Examples**
+### Examples
 
 ```js
 // Good
@@ -152,7 +152,7 @@ function(bar) {
 }
 ```
 
-### Names
+## Names
 
 - Do not use international characters, `$` or `\` in names.
 - Do not use `_` as the first of last character of a name.
@@ -172,27 +172,27 @@ var $;
 var _iAmSoPublic;
 ```
 
-**Rationale**
+### Rationale
 
 - JavaScript issues neither a compile-time warning nor a run-time warning if a required new is omitted. The capitalization convention is the only defense we have.
 
-### Semicolons
+## Semicolons
 
 - Put a semicolon at the end of every statement.
 
-**Rationale**
+### Rationale
 
 - JavaScript allows any expression to be used as a statement. This can mask some errors, particularly in the presence of semicolon insertion. Therefore lines without semicolons at the end must be read as a typo.
 
-### `return` statements
+## `return` statements
 
 - `return` statements should always be the last statement of a function.
 
-**Rationale**
+### Rationale
 
 - This helps understanding the flow of a complex function and helps debugging.
 
-### `if` statements
+## `if` statements
 
 - In the presence of a single statement:
   - If the condition and the statement are shorter than 80 character, have them on the same line
@@ -201,7 +201,7 @@ var _iAmSoPublic;
 - `if` and the conditions must be separated by one space.
 - Use `===` and `!==` operators instead of `==` and `!=`.
 
-**Examples**
+### Examples
 
 ```js
 // Good
@@ -227,13 +227,13 @@ else {
 }
 ```
 
-**Rationale**
+### Rationale
 
 - Short lines are preferred for readability.
 - Being able to compact an `if` statement helps having the entire outer block readable with no scroll.
 - `==` and `!=` operators do type coercion and should not be used.
 
-### Blank lines and whitespaces
+## Blank lines and whitespaces
 
 - Be reasonable with blank lines.
   - No blank lines before closing curly brackets.
@@ -242,35 +242,37 @@ else {
 - Leave an empty line at the end of each file.
 - Do not commit trailing whitespaces.
 
-**Rationale**
+### Rationale
+
 - The shorter the better, as it helps reading more without scrolling back and forth.
 - Git will complain if an empty line at the end of file is missing.
 
-### Strings
+## Strings
 
 - Use single quotes rather than double quotes.
 
-### Dependencies
+## Dependencies
 
 - Keep `dependencies` and `devDependencies` sorted alphabetically.
 - Versioning:
   - If major version M > 0, use the following: `M.x.x`
   - Otherwise, keep the minor version m fixed: `0.m.x`
 
-**Rationale**
+### Rationale
 
 - The sorted dependency list will match [David's list](https://david-dm.org/w3c/echidna), easier to update the dependencies.
 - According to `man semver`, "Many authors treat a `0.x` version as if the `x` were the major 'breaking-change' indicator".
 
-### Git commit messages
+## Git commit messages
 
 - Use imperative present tense for commit messages as [suggested in the official documentation](http://git-scm.com/book/en/v2/Distributed-Git-Contributing-to-a-Project#Commit-Guidelines).
 - When commiting a fix, start your line with "Fix #xx", xx being the issue number.
 
-**Examples**
+### Examples
+
 ```
 Good:
 git commit -m 'Fix #42: Answer the Ultimate Question of Life, The Universe, and Everything'
 ```
 
-## **[WORK IN PROGRESS -- DO NOT EDIT]**
+# /!\ WORK IN PROGRESS -- DO NOT EDIT /!\
