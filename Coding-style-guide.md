@@ -38,7 +38,7 @@ foo()
 
 ## Strictness
 
-- Always use the [strict mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode)
+- Always use the [strict mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode).
 - Always start a file with `'use strict';` on the very first line unless there is block comment at line 1. In that case, leave a blank between the block comment and the strict mode statement.
 
 ### Rationale
@@ -52,7 +52,7 @@ foo()
 
 ### Rationale
 
-- This leaves more room for the 80-char limit.
+- This leaves more room for the 80-char max length.
 - The performance overhead of the 2 spaces is not relevant.
 
 ## Comments
