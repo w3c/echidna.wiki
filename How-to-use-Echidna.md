@@ -4,7 +4,7 @@ To use the automated publication workflow system, you first need to get a token 
 
 # Check your document using Specberus
 
-Make sure your document passes [Specberus](http://www.w3.org/2014/10/pubrules/) with the default options.
+Make sure your document passes [Specberus](http://www.w3.org/2014/10/pubrules/) with the default options and WD profile.
 
 # Request a publication
 
