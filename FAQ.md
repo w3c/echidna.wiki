@@ -22,11 +22,20 @@ You can send a bug report to [<code>public-pubrules-comments@w3.org</code>](mail
 You can also file a new issue [for Echidna](https://github.com/w3c/echidna/issues/new), or [for Specberus](https://github.com/w3c/specberus/issues/new), depending on the piece that is affected.  
 Forking a project and submitting a <abbr title="Pull request">PR</abbr> to fix the bug you found will make you sleep much better.
 
+#### But, wait. I use [spec-generator](https://github.com/w3c/spec-generator) for my documents. What about me?
+We've got your back. Some limited support for spec-generator is available at this stage. You should publish using a `manifest` file, and tweak it in a special way. Contact the team for more information.
+
+#### What about other preprocessors, like Bikeshed or Anolis?
+We are really interested in adding support for those too in future releases. Please do talk to us; we want to find with you the best way to tackle those soon.
+
 #### I have great ideas to improve this system. Who will listen?
 [We will](mailto:public-pubrules-comments@w3.org).
 
 #### I'm calling Echidna from my web site. Why does it fail?
 If you're invoking the Echidna API from a web application (as opposed to calling from a backend, eg a GitHub hook), your requests will fail because of the [same-origin policy](https://en.wikipedia.org/wiki/Same-origin_policy). Please [contact us](mailto:public-pubrules-comments@w3.org) to have your host added to our [list of permitted clients](https://github.com/w3c/echidna/blob/master/config.js.example#L20).
+
+#### My group has moved, and we're now working at a different site. But I registered the token with the old URL. What shall I do?
+Please contact us. We plan to make tokens more versatile, and offer tools, eg a form, to let users handle this kind of situations by themselves. But in the meantime, the URL associated to your token will have to be changed manually by the Echidna team.
 
 #### These things have weird names. What do they mean, and how are they pronounced?
 Specberus (*spĕk′bər-əs*) was born first. Legend has it that it's a portmanteau of &ldquo;specification&rdquo; and &ldquo;Cerberus&rdquo; (the mythical dog). However, only [@darobin](https://github.com/darobin) knows for sure.  
