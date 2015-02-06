@@ -233,7 +233,7 @@ if(foo){ /* ... */ }
 - The sorted dependency list will match [David's list](https://david-dm.org/w3c/echidna), easier to update the dependencies.
 - According to `man semver`, "Many authors treat a `0.x` version as if the `x` were the major 'breaking-change' indicator".
 
-### Git commits
+### Git commit messages
 
 - Use imperative present tense for commit messages as [suggested in the official documentation](http://git-scm.com/book/en/v2/Distributed-Git-Contributing-to-a-Project#Commit-Guidelines).
 - When commiting a fix, start your line with "Fix #xx", xx being the issue number.
