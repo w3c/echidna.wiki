@@ -35,3 +35,8 @@ Here is a simple manifest line that will trigger the spec-generator with respec:
 
 The resulted output from the spec-generator will then be given to the checkers and eventually published.
 
+# data-editor-id
+
+specberus will expect you to add editorId information in your document. You can find those using [https://www.w3.org/users/search](user search) form. This is the id associated with the W3C account of the individual, such as '56102', and it needs to appear in the markup:
+
+`<dd data-editor-id="56102">Ilya Grigorik</dd>`
