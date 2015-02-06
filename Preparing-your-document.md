@@ -33,4 +33,5 @@ Here is a simple manifest line that will trigger the spec-generator with respec:
 
 `index.html?specStatus=WD;shortName=frame-timing respec`
 
+The resulted output from the spec-generator will then be given to the checkers and eventually published.
 
