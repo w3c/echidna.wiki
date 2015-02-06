@@ -4,7 +4,7 @@ Echidna, together with a few related sub-projects and tools, is **the <abbr titl
 
 To start using the system, you will need:
 
-1.[[Prepare you document|Preparing-your-document]].
+1. [[Prepare you document|Preparing-your-document]].
 
 2. A [[token for your specification|Token creation]].
 
