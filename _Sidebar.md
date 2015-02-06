@@ -1,6 +1,4 @@
 * [[Home]]
-  * [[Global workflow]]
-  * [[Step interfaces]]
   * [[Preparing your document]]
   * [[Token creation]]
   * [[How to use Echidna]]
