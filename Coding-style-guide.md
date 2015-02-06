@@ -15,7 +15,7 @@ my-file.js
 ### Line length
 
 - Avoid lines longer than 80 characters.
-- Exception can be made for long strings or comments. 
+- Exception can be made for long strings or comments.
 - When breaking a line, place the break after an operator, not before.
 
 **Examples**
@@ -84,17 +84,50 @@ var foo = 'bar'
 
 - Declaring variables helps to detect undeclared variables that may become implied globals.
 
+### Block statements
+
+- Opening braces go on the same line as the statement.
+- Insert one space before the opening curly brace.
+
+```js
+// Good
+if (condition) {
+  /* ... */
+}
+
+// Good
+function () {
+  /* ... */
+}
+
+// Bad
+if (true)
+{
+  console.log('losing');
+}
+
+// Bad
+function ()
+{
+  /* ... */
+}
+
+
+// Bad
+if(foo){
+  /* ... */
+}
+```
 
 ### Function declarations
 
 - All functions should be declared before they are used.
 - Inner functions should follow the var statements.
 - Do not insert spaces between the function name and the arguments.
-- Insert one space between the arguments and the opening curly brace.
 - If a function literal is anonymous, insert one space before the word `function` and the arguments.
 - Keep your functions short, about 15 lines maximum per function.
 - Closures should be named, as it produces better stack traces.
-- Short closures with a single statement can be one-liners.
+- Short closures with a single statement can be one-liners as long as the max line length is respected.
 
 **Examples**
 
@@ -166,7 +199,6 @@ var _iAmSoPublic;
   - Otherwise, break it and make us of curly brackets
 - Always use curly brackets when the if body is made of multiple statements
 - `if` and the conditions must be separated by one space.
-- The condition and the opening curly bracket must be separated by one space
 - Use `===` and `!==` operators instead of `==` and `!=`.
 
 **Examples**
@@ -193,9 +225,6 @@ else if (foo2) {
 else {
   notBar();
 }
-
-// Bad
-if(foo){ /* ... */ }
 ```
 
 **Rationale**
