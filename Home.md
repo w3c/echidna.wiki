@@ -8,6 +8,6 @@ To start using the system, you will need:
 
 2. to get a [[token for your specification|Token creation]].
 
-3. Once you're done with the steps above, you're ready to [[use Echidna|How to use Echidna]].
+Once you're done with the steps above, you're ready to [[use Echidna|How to use Echidna]].
 
 In case of doubts, there is also a handy [[FAQ|FAQ]]. Contact your team contact if your question isn't addressed there or ask your question IRC, channel #pub.
