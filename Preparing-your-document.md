@@ -1,0 +1,32 @@
+Echidna will automatically fetch the _source of the specification_ link given during the token registration step by the Team Contact. It expects to retrieve 2 possible resources:
+
+1. a staged HTML5 document, which will handed down to the checkers before publication
+2. a manifest file (anything that doesn't start with '<' will be considered a manifest file)
+
+## Staged HTML5 document
+
+Your specification doesn't make use of additional resources, ie no images or external style sheets. Only the HTML document will get published.
+
+## Manifest file
+
+Your specification does make use of additional resources, ie images or external style sheets. Echidna is expected to download all of the additional resources and publish them as well.
+
+The syntax of that file is as follows, in order:
+- lines starting with '#' will be ignored
+- if the link contains a whitespace, use the spec-generator tool (see below)
+- otherwise it will be a relative link to be fetched and published
+
+## spec-generator
+
+Echidna will use the [spec-generator](https://github.com/w3c/spec-generator) if a line in the manifest 
+contains a space. The syntax of that line is as follows:
+
+`<relative link> <type>`
+
+Echidna will then invoke the spec-generator with the link, the type, and today's date. Note that, at the moment at least, the link itself needs to contain both `shortName` and `specStatus` parameters as well.
+
+Here is a simple manifest file that will trigger the spec-generator with respec:
+
+`index.html?specStatus=WD;shortName=frame-timing respec`
+
+
