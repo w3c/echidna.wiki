@@ -1,5 +1,24 @@
 # /!\ WORK IN PROGRESS -- DO NOT EDIT /!\
 
+## Table of contents
+
+* [JavaScript Filenames](#javascript-filenames)
+* [Line length](#line-length)
+* [Strictness](#strictness)
+* [Indentation](#indentation)
+* [Comments](#comments)
+* [Variable declarations](#variable-declarations)
+* [Block statements](#block-statements)
+* [Function declarations](#function-declarations)
+* [Names](#names)
+* [Semicolons](#semicolons)
+* [`return` statements](#return-statements)
+* [`if` statements](#if-statements)
+* [Blank lines and whitespaces](#blank-lines-and-whitespaces)
+* [Strings](#strings)
+* [Dependencies](#dependencies)
+* [Git commit messages](#git-commit-messages)
+
 ## JavaScript Filenames
 
 - Filenames must be lowercase.
