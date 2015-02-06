@@ -4,7 +4,7 @@ Echidna, together with a few related sub-projects and tools, is **the <abbr titl
 
 To start using the system, you will need:
 
-1. [[a token for your specification|Token creation]].
+1. A [[token for your specification|Token creation]].
 
 2. Once you obtained a token, you're ready to [[use Echidna|How to use Echidna]].
 
