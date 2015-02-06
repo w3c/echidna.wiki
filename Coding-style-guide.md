@@ -1,3 +1,5 @@
+## **[WORK IN PROGRESS -- DO NOT EDIT]**
+
 ### JavaScript Filenames
 
 - Filenames must be lowercase.
@@ -241,3 +243,5 @@ if(foo){ /* ... */ }
 Good:
 git commit -m 'Fix #42: Answer the Ultimate Question of Life, The Universe, and Everything'
 ```
+
+## **[WORK IN PROGRESS -- DO NOT EDIT]**
