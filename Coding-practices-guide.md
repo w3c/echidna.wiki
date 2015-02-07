@@ -50,6 +50,7 @@ function addElement(array, element) {
   array.push(element); // Mutates array
   return array;
 }
+```
 
 ## Functional traversal vs. imperative traversal
 
