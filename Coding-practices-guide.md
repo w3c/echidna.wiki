@@ -3,6 +3,7 @@
 ## Table of contents
 
 - [Asynchronous computations](#asynchronous-computations)
+- [Immutable data structures](#immutable-data-structures)
 - [Functional traversal vs. imperative traversal](#functional-traversal-vs-imperative-traversal)
 - [`eval` is Evil](#eval-is-evil)
 - [Tests](#tests)
@@ -23,6 +24,12 @@
 // The new readFile returns a promise rather than expecting a callback
 var readFile = Promise.denodeify(require('fs').readFile);
 ```
+
+## Immutable data structures
+
+- Use collections from [Immutable.js](https://github.com/facebook/immutable-js) ([documentation](http://facebook.github.io/immutable-js/docs/#/) is here).
+- Prefer [`Immutable.List`s](http://facebook.github.io/immutable-js/docs/#/List), [`Immutable.Stack`s](http://facebook.github.io/immutable-js/docs/#/Stack), [`Immutable.Set`s](http://facebook.github.io/immutable-js/docs/#/List), ... over mutable `Array`s.
+- Prefer [`Immutable.Map`s](http://facebook.github.io/immutable-js/docs/#/Map) over mutable `Object`s.
 
 ## Functional traversal vs. imperative traversal
 
