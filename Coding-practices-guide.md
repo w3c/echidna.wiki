@@ -14,7 +14,10 @@
   - [Promises](https://www.promisejs.org/) by Forbes Lindesay
   - [Callbacks are imperative, promises are functional](https://blog.jcoglan.com/2013/03/30/callbacks-are-imperative-promises-are-functional-nodes-biggest-missed-opportunity/), by James Coglan
   - [You're Missing the Point of Promises](https://blog.domenic.me/youre-missing-the-point-of-promises/), by Domenic Denicola
-- When dealing with Node-style callbacks, use:
+- When dealing with Node-style callbacks, use `Promise.denodeify`.
+
+### Examples
+
 ```js
 // The new readFile returns a promise rather than expecting a callback
 var readFile = Promise.denodeify(require('fs').readFile);
