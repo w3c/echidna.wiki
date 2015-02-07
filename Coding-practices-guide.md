@@ -1,6 +1,6 @@
 # /!\ WORK IN PROGRESS -- DO NOT EDIT /!\
 
-## Table contents
+## Table of contents
 
 - [Asynchronous computations](#asynchronous-computations)
 - [Functional traversal vs. imperative traversal](#functional-traversal-vs-imperative-traversal)
