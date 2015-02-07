@@ -3,6 +3,7 @@
 ## Table contents
 
 - [Asynchronous computations](#asynchronous-computations)
+- [Functional traversal vs. imperative traversal](#functional-traversal-vs-imperative-traversal)
 - [`eval` is Evil](#eval-is-evil)
 - [Tests](#tests)
 
@@ -21,6 +22,54 @@
 ```js
 // The new readFile returns a promise rather than expecting a callback
 var readFile = Promise.denodeify(require('fs').readFile);
+```
+
+## Functional traversal vs. imperative traversal
+
+- When traversing collections, make your code describe the "What" (you want to do) rather than the "How" (you want to do it). This leads to more meaningful code, focused on the actual behavior you wanted to achieve rather than the mechanics of traversing your collections. Mechanics are now abstracted. Code is also usually shorter and defines less temporary variables.
+- As a rule of thumbs, this means less to no uses of `for` and `while` loop, and more uses of `map`, `reduce` and `filter` functions.
+- This usually helps to separate concerns.
+
+### Examples
+
+```js
+function double(x) { return 2 * x; }
+
+// Good
+[1, 2, 3, 4].map(double);
+
+// Bad
+function doubleArray(input) {
+  var result = [];
+
+  for (var i = 0; i < input.length; ++i) {
+    result[i] = double(input[i]); // Only this line matters in the end...
+  }
+
+  return result;
+}
+
+imperativeDouble([1, 2, 3, 4]);
+```
+
+```js
+function isEven(x) { return x % 2 === 0; }
+
+// Good
+[1, 2, 3, 4].filter(isEven);
+
+// Bad
+function evenArray(input) {
+  var result = [];
+
+  for (var i in input) {
+    if (isEven(i)) result.push(i); // Again, only this line is relevant
+  }
+
+  return result;
+}
+
+evenArray([1, 2, 3, 4]);
 ```
 
 ## `eval` is Evil
