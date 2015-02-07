@@ -269,7 +269,7 @@ var _iAmSoPublic;
 
 - Use single quotes rather than double quotes.
 
-## Dependencies
+## npm dependencies
 
 - Keep `dependencies` and `devDependencies` sorted alphabetically.
 - Versioning:
