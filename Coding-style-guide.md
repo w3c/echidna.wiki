@@ -9,11 +9,11 @@
 * [Comments](#comments)
 * [Variable declarations](#variable-declarations)
 * [Block statements](#block-statements)
+* [`if` statements](#if-statements)
+* [`return` statements](#return-statements)
 * [Function declarations](#function-declarations)
 * [Names](#names)
 * [Semicolons](#semicolons)
-* [`return` statements](#return-statements)
-* [`if` statements](#if-statements)
 * [Blank lines and whitespaces](#blank-lines-and-whitespaces)
 * [Strings](#strings)
 * [Dependencies](#dependencies)
@@ -137,6 +137,55 @@ if(foo){
 }
 ```
 
+## `if` statements
+
+- In the presence of a single statement:
+  - If the condition and the statement are shorter than 80 character, have them on the same line
+  - Otherwise, break it and make us of curly brackets
+- Always use curly brackets when the if body is made of multiple statements
+- `if` and the conditions must be separated by one space.
+- Use `===` and `!==` operators instead of `==` and `!=`.
+
+### Examples
+
+```js
+// Good
+if (foo) {
+  bar1();
+  bar2();
+}
+
+// Good
+if (foo1) bar1();
+else if (foo2) bar2();
+else notBar();
+
+// Bad
+if (foo1) {
+  bar1();
+}
+else if (foo2) {
+  bar2();
+}
+else {
+  notBar();
+}
+```
+
+### Rationale
+
+- Short lines are preferred for readability.
+- Being able to compact an `if` statement helps having the entire outer block readable with no scroll.
+- `==` and `!=` operators do type coercion and should not be used.
+
+## `return` statements
+
+- `return` statements should always be the last statement of a function.
+
+### Rationale
+
+- This helps understanding the flow of a complex function and helps debugging.
+
 ## Function declarations
 
 - All functions should be declared before they are used.
@@ -201,55 +250,6 @@ var _iAmSoPublic;
 ### Rationale
 
 - JavaScript allows any expression to be used as a statement. This can mask some errors, particularly in the presence of semicolon insertion. Therefore lines without semicolons at the end must be read as a typo.
-
-## `return` statements
-
-- `return` statements should always be the last statement of a function.
-
-### Rationale
-
-- This helps understanding the flow of a complex function and helps debugging.
-
-## `if` statements
-
-- In the presence of a single statement:
-  - If the condition and the statement are shorter than 80 character, have them on the same line
-  - Otherwise, break it and make us of curly brackets
-- Always use curly brackets when the if body is made of multiple statements
-- `if` and the conditions must be separated by one space.
-- Use `===` and `!==` operators instead of `==` and `!=`.
-
-### Examples
-
-```js
-// Good
-if (foo) {
-  bar1();
-  bar2();
-}
-
-// Good
-if (foo1) bar1();
-else if (foo2) bar2();
-else notBar();
-
-// Bad
-if (foo1) {
-  bar1();
-}
-else if (foo2) {
-  bar2();
-}
-else {
-  notBar();
-}
-```
-
-### Rationale
-
-- Short lines are preferred for readability.
-- Being able to compact an `if` statement helps having the entire outer block readable with no scroll.
-- `==` and `!=` operators do type coercion and should not be used.
 
 ## Blank lines and whitespaces
 
