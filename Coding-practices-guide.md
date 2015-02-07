@@ -2,8 +2,23 @@
 
 ## Table contents
 
+- [Asynchronous computations](#asynchronous-computations)
 - [`eval` is Evil](#eval-is-evil)
 - [Tests](#tests)
+
+## Asynchronous computations
+
+- Prefer Promises over callbacks whenever possible. Promises are the future (see what I did?).
+- Promises can be confusing. Read about it:
+  - The [Promise object on MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)
+  - [Promises](https://www.promisejs.org/) by Forbes Lindesay
+  - [Callbacks are imperative, promises are functional](https://blog.jcoglan.com/2013/03/30/callbacks-are-imperative-promises-are-functional-nodes-biggest-missed-opportunity/), by James Coglan
+  - [You're Missing the Point of Promises](https://blog.domenic.me/youre-missing-the-point-of-promises/), by Domenic Denicola
+- When dealing with Node-style callbacks, use:
+```js
+// The new readFile returns a promise rather than expecting a callback
+var readFile = Promise.denodeify(require('fs').readFile);
+```
 
 ## `eval` is Evil
 
