@@ -4,6 +4,7 @@
 
 - [Asynchronous computations](#asynchronous-computations)
 - [Immutable data structures](#immutable-data-structures)
+- [Side effects](#side-effects)
 - [Functional traversal vs. imperative traversal](#functional-traversal-vs-imperative-traversal)
 - [`eval` is Evil](#eval-is-evil)
 - [Tests](#tests)
@@ -30,6 +31,25 @@ var readFile = Promise.denodeify(require('fs').readFile);
 - Use collections from [Immutable.js](https://github.com/facebook/immutable-js) ([documentation](http://facebook.github.io/immutable-js/docs/#/) is here).
 - Prefer [`Immutable.List`s](http://facebook.github.io/immutable-js/docs/#/List), [`Immutable.Stack`s](http://facebook.github.io/immutable-js/docs/#/Stack), [`Immutable.Set`s](http://facebook.github.io/immutable-js/docs/#/List), ... over mutable `Array`s.
 - Prefer [`Immutable.Map`s](http://facebook.github.io/immutable-js/docs/#/Map) over mutable `Object`s.
+
+## Side-effects
+
+- [Side-effects](https://en.wikipedia.org/wiki/Side_effect_(computer_science)) can be a cause of errors that are hard to track down.
+- Write pure functions, functions without side-effects.
+- Try to respect the following convention: if a function has side effects, it does not return anything.
+- Mutating an object is a side effect. Return a modified copy of an element rather than mutating the element itself.
+
+```js
+// Good
+function addElement(list, element) {
+  return list.push(element); // Leaves list unchanged
+}
+
+// Bad
+function addElement(array, element) {
+  array.push(element); // Mutates array
+  return array;
+}
 
 ## Functional traversal vs. imperative traversal
 
