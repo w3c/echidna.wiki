@@ -25,8 +25,8 @@
 
 ### Examples
 
-```
-// Good
+```bash
+# Good
 my-file.js
 ```
 
