@@ -90,18 +90,24 @@ foo()
 
 ```js
 // Good
-var foo = 'bar';
 var bar = 'foo';
+var foo = 'bar';
 
 // Bad
-var foo = 'bar'
-,   bar = 'foo'
+var bar = 'foo'
+,   foo = 'bar'
 ;
+
+// Bad
+var bar = 'foo',
+    foo = 'bar';
 ```
 
 ### Rationale
 
 - Declaring variables helps to detect undeclared variables that may become implied globals.
+- A missing comma, due to semicolon insertion, will make the variable global instead of local, which is most likely a mistake.
+- Being explicit about `var` is the best way to avoid mistakes and to keep git from messing up the diff when a variable is changed or added.
 
 ## Block statements
 
