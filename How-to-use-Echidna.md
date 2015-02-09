@@ -13,11 +13,8 @@ Once you have a token, you can submit your document via a `POST`:
 curl 'https://labs.w3.org/echidna/api/request' --data 'url=<documentUrl>&decision=<decisionUrl>&token=<token>'
 ```
 
-You may also want to publish a compound document. If that's the case, you can submit a manifest instead of an html page and add an addition parameter `isManifest=true`.
+You may also want to publish a compound document. If that's the case, you can submit a manifest instead of an html page. The documents **not** starting with '<' will be considered as manifests.
 Note: the first file listed in the manifest will be renamed `Overview.html`
-```
-curl 'https://labs.w3.org/echidna/api/request' --data 'url=<documentUrl&decision=<decisionUrl>&isManifest=true&token=<token>'
-```
 
 The `POST` will return a unique identifier you can use to get the status of the request
 
