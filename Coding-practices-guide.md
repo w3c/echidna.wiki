@@ -29,7 +29,7 @@ var readFile = Promise.denodeify(require('fs').readFile);
 ## Immutable data structures
 
 - Use collections from [Immutable.js](https://github.com/facebook/immutable-js) ([documentation](http://facebook.github.io/immutable-js/docs/#/) is here).
-- Prefer [`Immutable.List`s](http://facebook.github.io/immutable-js/docs/#/List), [`Immutable.Stack`s](http://facebook.github.io/immutable-js/docs/#/Stack), [`Immutable.Set`s](http://facebook.github.io/immutable-js/docs/#/List), ... over mutable `Array`s.
+- Prefer [`Immutable.List`](http://facebook.github.io/immutable-js/docs/#/List), [`Immutable.Stack`](http://facebook.github.io/immutable-js/docs/#/Stack), [`Immutable.Set`](http://facebook.github.io/immutable-js/docs/#/List), ... over mutable `Array`.
 - Prefer [`Immutable.Map`s](http://facebook.github.io/immutable-js/docs/#/Map) over mutable `Object`s.
 
 ## Side-effects
