@@ -6,6 +6,10 @@ To use the automated publication workflow system, you first need to get a token 
 
 Make sure your document passes [Specberus](http://www.w3.org/2014/10/pubrules/) with the default options and WD profile.
 
+# Group decision
+
+Every publication needs to point to the Working Group decision to publish, per the 2014 Process: "must record the group's decision to request publication. Consensus is not required, as this is a procedural step".
+
 # Request a publication
 
 Once you have a token, you can submit your document via a `POST`:
