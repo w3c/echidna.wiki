@@ -1,5 +1,3 @@
-# /!\ WORK IN PROGRESS -- DO NOT EDIT /!\
-
 ## Table of contents
 
 * [JavaScript Filenames](#javascript-filenames)
@@ -286,5 +284,3 @@ var _iAmSoPublic;
 
 - The sorted dependency list will match [David's list](https://david-dm.org/w3c/echidna), easier to update the dependencies.
 - According to `man semver`, "Many authors treat a `0.x` version as if the `x` were the major 'breaking-change' indicator".
-
-# /!\ WORK IN PROGRESS -- DO NOT EDIT /!\
