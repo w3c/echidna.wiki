@@ -1,5 +1,3 @@
-# /!\ WORK IN PROGRESS -- DO NOT EDIT /!\
-
 ## Table of contents
 
 - [Asynchronous computations](#asynchronous-computations)
@@ -111,5 +109,3 @@ evenArray([1, 2, 3, 4]);
 
 - Always provide tests.
 - Try to make your tests self-contained. Not doing so can result in unexpected behavior when running tests locally compared to when they are run on the CI instance.
-
-# /!\ WORK IN PROGRESS -- DO NOT EDIT /!\
