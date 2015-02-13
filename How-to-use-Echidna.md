@@ -1,7 +1,3 @@
-# Token
-
-To use the automated publication workflow system, you first need to get a token associated with a specification. Ask your team contact to [generate a token](https://github.com/w3c/echidna/wiki/Token-creation) for your specification. 
-
 # Check your document using Specberus
 
 Make sure your document passes [Specberus](http://www.w3.org/2014/10/pubrules/) with the default options and WD profile.
@@ -10,9 +6,13 @@ Make sure your document passes [Specberus](http://www.w3.org/2014/10/pubrules/) 
 
 Every publication needs to point to the Working Group decision to publish, per the 2014 Process: "must record the group's decision to request publication. Consensus is not required, as this is a procedural step".
 
+# Token
+
+To use the automated publication workflow system, you first need to get a token associated with a specification. Ask your team contact to [generate a token](https://github.com/w3c/echidna/wiki/Token-creation) for your specification. 
+
 # Request a publication
 
-Once you have a token, you can submit your document via a `POST`:
+Once you have a document, a Group decision, and a token, you can submit your document via a `POST`:
 ```
 curl 'https://labs.w3.org/echidna/api/request' --data 'url=<documentUrl>&decision=<decisionUrl>&token=<token>'
 ```
