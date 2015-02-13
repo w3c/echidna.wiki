@@ -37,6 +37,7 @@ The resulted output from the spec-generator will then be given to the checkers a
 
 # data-editor-id
 
-[specberus](http://www.w3.org/2014/10/pubrules/) will expect you to add editor ids in your document. You can find those using [user search](https://www.w3.org/users/search) form. This is the id associated with the W3C account of the individual, such as '56102', and it needs to appear in the markup:
+[specberus](http://www.w3.org/2014/10/pubrules/) will expect you to add editor ids in your document. You can find those using [myprofile](https://www.w3.org/users/myprofile), which
+gets redirected to https://www.w3.org/users/[USER_ID], or [user search](https://www.w3.org/users/search) form. This is the id associated with the W3C account of the individual, such as '56102', and it needs to appear in the markup:
 
 `<dd data-editor-id="6457">plh</dd>`
