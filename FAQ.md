@@ -3,10 +3,10 @@
 [Specberus](https://github.com/w3c/specberus) is the new *pubrules* checker.
 
 #### Can I check my document against Specberus before I attempt to publish?
-In fact, you are encouraged to do that. That way, you might save yourself some time re-submitting the same document for publication over and over again. It will also spare the public mailing list ([<code>public-tr-notifications@w3.org</code>](mailto:public-tr-notifications@w3.org)) some noise, as every failed attempt to publish is reported there.
+In fact, you are encouraged to do that. That way, you might save yourself some time re-submitting the same document for publication over and over again. It will also spare the public mailing list ([`public-tr-notifications@w3.org`](mailto:public-tr-notifications@w3.org)) some noise, as every failed attempt to publish is reported there.
 
 #### So, where is Specberus?
-[<code>http://www.w3.org/2014/10/pubrules/</code>](http://www.w3.org/2014/10/pubrules/)
+[`http://www.w3.org/2014/10/pubrules/`](http://www.w3.org/2014/10/pubrules/)
 
 #### Can I publish a <abbr title="First public working draft">FPWD</abbr> with Echidna? A <abbr title="Working group note">WG-NOTE</abbr>? A <abbr title="Recommendation">REC</abbr>?
 No, no and no. At this early stage, Echidna can handle only <abbr title="Working draft">WD</abbr>s. The system will be extended to support other types of specs soon. The FPWD still has to be published *manually*, but after that, subsequent revisions of the draft can be submitted to Echidna.
@@ -18,7 +18,7 @@ No. Only HTML5 documents are supported (both HTML and XML syntax).
 Both projects are copyright W3C. Both are also open source, released under the MIT license. You are free to fork, use and share, under the terms of that license.
 
 #### I found a bug. What shall I do?
-You can send a bug report to [<code>public-pubrules-comments@w3.org</code>](mailto:public-pubrules-comments@w3.org).  
+You can send a bug report to [`public-pubrules-comments@w3.org`](mailto:public-pubrules-comments@w3.org).  
 You can also file a new issue [for Echidna](https://github.com/w3c/echidna/issues/new), or [for Specberus](https://github.com/w3c/specberus/issues/new), depending on the piece that is affected.  
 Forking a project and submitting a <abbr title="Pull request">PR</abbr> to fix the bug you found will make you sleep much better.
 
@@ -44,3 +44,6 @@ Echidna (*ĭ-kĭd′nə*) oversees and controls Specberus and the other pieces o
 #### Who created this outstanding piece of engineering?
 The people at W3C, with the help of a few close collaborators.  
 Check the *contributors* graphs [for Echidna](https://github.com/w3c/echidna/graphs/contributors) and [for Specberus](https://github.com/w3c/specberus/graphs/contributors) for more details.
+
+#### Where can I find you to continue this nice conversation?
+In [`public-pubrules-comments@w3.org`](mailto:public-pubrules-comments@w3.org), and also in the channel [`#pub`](irc://irc.w3.org:6667/pub) on [<abbr title="World Wide Web Consortium">W3C</abbr>'s public <abbr title="Internet Relay Chat">IRC</abbr> server](http://www.w3.org/wiki/IRC).
