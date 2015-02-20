@@ -14,7 +14,7 @@ Only the HTML document will get published if the checkers are happy.
 When your specification does make use of additional resources, ie images or external style sheets. Echidna is expected to download all of the additional resources listed in the manifest and publish them all.
 
 The syntax of that file is as follows, in order:
-- lines starting with '#' will be ignored
+- Use `# ...` to comment part of a line, it will be ignored by the parser
 - if the link contains a whitespace, use the spec-generator tool (see below)
 - otherwise it will be a relative link to be fetched and published
 
