@@ -76,9 +76,9 @@ Welcome back! now that you have all the things above, you can finally proceed to
    curl 'https://labs.w3.org/echidna/api/request' --data 'url=<echidnaConfigURL>&decision=<decisionUrlOnMailingList>&token=<W3Ctoken> 
    ```
 
-Finally, once you do that, you can check if your document actually got published by going to the [TR-Notification list](https://lists.w3.org/Archives/Public/public-tr-notifications/). If something went wrong, it will tell you what happened (and hopefully what you need to fix!). 
+   Finally, once you do that, you can check if your document actually got published by going to the [TR-Notification list](https://lists.w3.org/Archives/Public/public-tr-notifications/). If something went wrong, it will tell you what happened (and hopefully what you need to fix!). 
 
-Otherwise, you should see success! If successful, your Working Draft should now be on /TR/.
+   Otherwise, you should see success! If successful, your Working Draft should now be on /TR/.
 
 
 
