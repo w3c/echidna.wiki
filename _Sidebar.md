@@ -4,6 +4,7 @@
   * [[Token creation]]
   * [[How to use Echidna]]
   * [[How to use Echidna with ReSpec and GitHub]]
+  * [[Setting up Echidna as a GitHub hook]]
   * [[FAQ]]
 * Hacking Echidna
   * [[Coding style guide]]
