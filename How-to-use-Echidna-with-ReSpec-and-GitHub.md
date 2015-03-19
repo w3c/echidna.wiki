@@ -1,6 +1,6 @@
 **YOU DON'T NEED TO ACTUALLY INSTALL ENCHIDA AT ALL!**
 
-Before you start - unfortunately, there are a few process things you need to do. **These steps can take about 1-2 weeks to complete**. 
+Before you start - unfortunately, there are a few process things you need to do. **These steps can take about 1-2 weeks to complete**. Note however that you need to do that only once.
 
 You will need the following:
 
@@ -9,6 +9,7 @@ You will need the following:
 3. The "editor ID"  of each editor of the spec.
 
 ## Working Group Approval
+
 In order to publish your document using the new process, you need to get consensus to do so by your Working Group by emailing your group's mailing list. See, for example, how [approval was requested for the WebApps WG](https://lists.w3.org/Archives/Public/public-webapps/2014JulSep/0627.html)
 
 The chair will generally put out a Call for Consensus (CFC), which can take about 1 week. 
@@ -16,11 +17,11 @@ The chair will generally put out a Call for Consensus (CFC), which can take abou
 Once you get approval (or the CFC), keep the URL handy cause your will need it later to actually publish! 
 
 ## The Token
-You will need to get a token for your spec from the W3C. You can request this while you are waiting for WG consensus through the CFC (see above)! Email either your team contact or webreq@w3.org.
 
-You will get an email within a few days with your token. 
+You will need to get a token for your spec from the W3C. You can request this while you are waiting for WG consensus through the CFC (see above)! Please ask your team contact to do so.
 
 ## The Editor IDs
+
 Then you will need to get the IDs for the Editors of your spec. You can find yours by going to [your W3C profile](https://www.w3.org/users/myprofile):
 
 <image with arrows to where the ID is>
@@ -35,9 +36,10 @@ editors: [{
 ```
 
 ## Actually publishing
+
 Welcome back! now that you have all the things above, you can finally proceed to publishing.
 
-1. Go to the root directory where your spec is and make a config file for your spec. Call it ECHIDNA.
+1. Go to the root directory where your spec is and make a config file for your spec. It can take the name you want. As an example, let's call it ECHIDNA.
 
    ```BASH 
    touch ECHIDNA
