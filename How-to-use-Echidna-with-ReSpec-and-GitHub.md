@@ -18,7 +18,15 @@ Once you get approval (or the CFC), keep the URL handy cause your will need it l
 
 ## The Token
 
-You will need to get a token for your spec from the W3C. You can request this while you are waiting for WG consensus through the CFC (see above)! Please ask your team contact to do so.
+You will need to get a token for your spec from the W3C. You can request the token while you are waiting for WG consensus through the CFC (see above)!
+
+What you actually need to do:
+
+ 1. Find your team contact, or if you don't know who that is, just email `team-webapps@w3.org` and cc: the WG chair(s) on your requests so everyone is aware and in sync.  
+ 1. In the email, say you want an Echidna Token for your spec (and a link to your spec).  
+ 1. include the URL to the Call for Consensus (CFC) to publish the spec using the new publication process.
+ 
+If you have multiple specs you want to publish, feel free to batch them in the same email.
 
 ## The Editor IDs
 
