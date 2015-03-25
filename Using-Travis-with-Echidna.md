@@ -19,8 +19,10 @@ The latter "secure" line is actually the encrypted token that you were given to 
 Basically, you install the travis tool (gem install travis), then run: 
 ```Bash
 travis encrypt TOKEN=your.beautiful.token 
+```
 
 This will respond with: 
+
 ```Bash
 secure: "some encrypted garbage" 
 ```
