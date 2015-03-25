@@ -22,7 +22,7 @@ You will need to get a token for your spec from the W3C. You can request the tok
 
 What you actually need to do:
 
- 1. Find your team contact, or if you don't know who that is, just email `team-webapps@w3.org` and cc: the WG chair(s) on your requests so everyone is aware and in sync.  
+ 1. Find your team contact and cc the WG chair(s) on your requests so everyone is aware and in sync.  
  1. In the email, say you want an Echidna Token for your spec (and a link to your spec).  
  1. include the URL to the Call for Consensus (CFC) to publish the spec using the new publication process.
  
