@@ -41,6 +41,13 @@ Please contact us. We plan to make tokens more versatile, and offer tools, eg a 
 Specberus (*spĕk′bər-əs*) was born first. Legend has it that it's a portmanteau of &ldquo;specification&rdquo; and &ldquo;Cerberus&rdquo; (the mythical dog). However, only [@darobin](https://github.com/darobin) knows for sure.  
 Echidna (*ĭ-kĭd′nə*) oversees and controls Specberus and the other pieces of the process, and because of that it is named after Cerberus' mother.
 
+#### Can I setup Echidna locally?
+Almost, but not completely yet: parts of the system are linked to W3C's DB and the IPP system.
+We tried to expose as much as possible in the source code provided in GitHub.
+At the minimum, you should be able to run [Specberus](https://github.com/w3c/specberus) locally and also the [`third-party-resources-checker`](https://github.com/dontcallmedom/third-party-resources-checker).  
+Refer to the section [*Hacking Echidna as a developer* in the README](https://github.com/w3c/echidna#hacking-echidna-as-a-developer) for more information.  
+There is an [ongoing effort](https://github.com/w3c/echidna/issues/97) to decouple Echidna from hard dependencies, and have it running stand-alone emulating those other parts with stubs.
+
 #### Who created this outstanding piece of engineering?
 The people at W3C, with the help of a few close collaborators.  
 Check the *contributors* graphs [for Echidna](https://github.com/w3c/echidna/graphs/contributors) and [for Specberus](https://github.com/w3c/specberus/graphs/contributors) for more details.
