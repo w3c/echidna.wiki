@@ -1,4 +1,4 @@
-**YOU DON'T NEED TO ACTUALLY INSTALL ENCHIDA AT ALL!**
+**YOU DON'T NEED TO ACTUALLY INSTALL ECHIDNA AT ALL!**
 
 Before you start - unfortunately, there are a few process things you need to do. **These steps can take about 1-2 weeks to complete**. Note however that you need to do that only once.
 
@@ -10,11 +10,11 @@ You will need the following:
 
 ## Working Group Approval
 
-In order to publish your document using the new process, you need to get consensus to do so by your Working Group by emailing your group's mailing list. See, for example, how [approval was requested for the WebApps WG](https://lists.w3.org/Archives/Public/public-webapps/2014JulSep/0627.html)
+In order to publish your document using the new process, you need to get consensus in your Working Group. You get this by emailing your group's mailing list. See, for example, how [approval was requested for the WebApps WG](https://lists.w3.org/Archives/Public/public-webapps/2014JulSep/0627.html).
 
 The chair will generally put out a Call for Consensus (CFC), which can take about 1 week. 
 
-Once you get approval (or the CFC), keep the URL handy cause your will need it later to actually publish! 
+Once you get approval (or the CFC), keep the URL handy 'cause you will need it later to actually publish! 
 
 ## The Token
 
