@@ -26,7 +26,7 @@ Forking a project and submitting a <abbr title="Pull request">PR</abbr> to fix t
 We've got your back. Some limited support for spec-generator is available at this stage. You should publish using a `manifest` file, and tweak it in a special way. Contact the team for more information.
 
 #### What about other preprocessors, like Bikeshed or Anolis?
-We are really interested in adding support for those too in future releases. Please do talk to us; we want to find with you the best way to tackle those soon.
+Those two seem to be losing traction, compared to spec-generator. If you *have* to use any of those, please do talk to us and we'll try to help.
 
 #### I have great ideas to improve this system. Who will listen?
 [We will](mailto:public-pubrules-comments@w3.org).
