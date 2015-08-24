@@ -23,7 +23,7 @@ You can also file a new issue [for Echidna](https://github.com/w3c/echidna/issue
 Forking a project and submitting a <abbr title="Pull request">PR</abbr> to fix the bug you found will make you sleep much better.
 
 #### But, wait. I use [spec-generator](https://github.com/w3c/spec-generator) for my documents. What about me?
-We've got your back. Some limited support for spec-generator is available at this stage. You should publish using a `manifest` file, and tweak it in a special way. Contact the team for more information.
+We've got your back. Some limited support for spec-generator is available at this stage. You should publish using a `manifest` file, and [[tweak it in a special way|How-to-use-Echidna-with-ReSpec-and-GitHub]].
 
 #### What about other preprocessors, like Bikeshed or Anolis?
 Those two seem to be losing traction, compared to spec-generator. If you *have* to use any of those, please do talk to us and we'll try to help.
