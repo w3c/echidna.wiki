@@ -6,7 +6,7 @@
 In fact, you are encouraged to do that. That way, you might save yourself some time re-submitting the same document for publication over and over again. It will also spare the public mailing list ([`public-tr-notifications@w3.org`](mailto:public-tr-notifications@w3.org)) some noise, as every failed attempt to publish is reported there.
 
 #### So, where is Specberus?
-[`http://www.w3.org/2014/10/pubrules/`](http://www.w3.org/2014/10/pubrules/)
+[`https://labs.w3.org/pubrules/`](https://labs.w3.org/pubrules/)
 
 #### Can I publish a <abbr title="First public working draft">FPWD</abbr> with Echidna? A <abbr title="Working group note">WG-NOTE</abbr>? A <abbr title="Recommendation">REC</abbr>?
 No, no and no. At this early stage, Echidna can handle only <abbr title="Working draft">WD</abbr>s. The system will be extended to support other types of specs soon. The FPWD still has to be published *manually*, but after that, subsequent revisions of the draft can be submitted to Echidna.
