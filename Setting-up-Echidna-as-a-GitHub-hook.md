@@ -1,5 +1,5 @@
 You can use Travis integration to ping Echidna whenever there's a commit.  
-[This PR](https://github.com/w3c/webdriver/pull/143) might be useful to you as a *template* of sorts: it contains almost every change that was needed in a real repo to set it up for automatic publication with Echidna.
+[This PR](https://github.com/w3c/webdriver/pull/143) or [this other PR](https://github.com/w3c/html-aria/pull/9) might be useful for you as *templates* of sorts: they contain almost every change that was needed in real repos to set them up for automatic publication with Echidna.
 
 For this you will need:
 
