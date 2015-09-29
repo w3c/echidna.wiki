@@ -61,7 +61,7 @@ Welcome back! now that you have all the things above, you can finally proceed to
    images/manifest-src-directive.svg
    ```
 
-3. Save it, and push that back to your gh-pages branch on GitHub. 
+3. Save it, and push that back to your [gh-pages branch](http://w3c.github.io/specs.html) on GitHub. 
 
    ```BASH
    git checkout gh-pages
