@@ -70,7 +70,7 @@ Welcome back! now that you have all the things above, you can finally proceed to
    git push
    ```
 
-4. Run your spec over the new PubRules and fix all the errors. PubRules won't accept a raw ReSpec document, so you can basically modify the following to suit your document: 
+4. Run your spec over the [new PubRules](https://labs.w3.org/pubrules/) and fix all the errors. PubRules won't accept a raw ReSpec document, so you can basically modify the following to suit your document: 
 
    https://labs.w3.org/spec-generator/?type=respec&url=https://w3c.github.io/linkToYourSpec/?specStatus=WD;shortName=theShortName
 
