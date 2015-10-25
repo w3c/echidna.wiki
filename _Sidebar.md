@@ -5,6 +5,7 @@
   * [[How to use Echidna]]
   * [[How to use Echidna with ReSpec and GitHub]]
   * [[Setting up Echidna as a GitHub hook]]
+  * [[Exceptions]]
   * [[FAQ]]
 * Hacking Echidna
   * [[Coding style guide]]
