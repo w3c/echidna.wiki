@@ -14,11 +14,9 @@ These are two examples of valid configuration:
 
 ```json
 {"hr-time-2": [
-    {"type": "at-rule"
+    {"type": "at-rule",
      "rule": "validation.css"},
-    {
-     "extra": { "message": "Attribute for not allowed on element a"},
-     "rule": "validation.html"}
+    {"rule": "validation.html"}
 ]}
 ```
 
