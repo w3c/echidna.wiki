@@ -21,8 +21,9 @@ These are two examples of valid configuration:
 ```
 
 ```json
-{"encrypted-media": [
-    {"type": "wrong-date",
-     "rule": "echidna.todays-date"}
+{"webrtc": [
+    {"rule": "headers.copyright"}
 ]}
 ```
+
+Rule names match the [https://github.com/w3c/specberus/tree/master/lib/rules rules in specberus].
