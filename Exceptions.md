@@ -22,7 +22,7 @@ These are two examples of valid configuration:
 
 ```json
 {"encrypted-media": [
-    {"key": "wrong-date",
+    {"type": "wrong-date",
      "rule": "echidna.todays-date"}
 ]}
 ```
