@@ -26,4 +26,4 @@ These are two examples of valid configuration:
 ]}
 ```
 
-Rule names match the [https://github.com/w3c/specberus/tree/master/lib/rules rules in specberus].
+Rule names match the [rules in specberus](https://github.com/w3c/specberus/tree/master/lib/rules).
