@@ -36,7 +36,8 @@ GET http://labs.w3.org/echidna/api/status?id=<id>
 
 # Current limitations
 - only ordinary Working Drafts (**no** FPWD, LC, CR, PR, or REC)
-- previous version must be a FPWD or ordinary WDs
+- previous version must be a FPWD or ordinary WDs (ie no LCWD)
 - only documents using the HTML5 format (no HTML4 or XHTML 1 documents)
 - only normative documents
 - only documents published under the September 1, 2015 process document
+- no change of editors or Group or shortname
