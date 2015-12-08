@@ -40,4 +40,4 @@ GET http://labs.w3.org/echidna/api/status?id=<id>
 - only documents using the HTML5 format (no HTML4 or XHTML 1 documents)
 - only normative documents
 - only documents published under the September 1, 2015 process document
-- no change of editors or Group or shortname
+- no change of Group or shortname
