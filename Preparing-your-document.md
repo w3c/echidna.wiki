@@ -1,13 +1,33 @@
-Echidna will automatically fetch the _source of the specification_ link given during the token registration step by the Team Contact. It expects to retrieve 2 possible resources:
+Echidna will automatically fetch the _source of the specification_ link given during the token registration step by the Team Contact. It expects to retrieve 3 possible resources:
 
 1. a staged HTML5 document, which will handed down to the checkers before publication
-2. a manifest file (anything that doesn't start with '<' will be considered a manifest file)
+2. a tar file, containing at least a HTML5 document named _Overview.html_
+3. a manifest file (anything that doesn't start with '<' will be considered a manifest file)
+
 
 ## Staged HTML5 document
 
 When your specification doesn't make use of additional resources, ie no images or external style sheets, and is ready to be published.
 
 Only the HTML document will get published if the checkers are happy.
+
+## Tar file
+
+If your specification consists of more than one file, you can send a tar file to Echidna containing at least the document named _Overview.html_ at its root.
+```
+foobar.tar
+├── Overview.html
+├── css
+│   └── style.css
+├── sample.html
+├── sample.pdf
+└── images
+    ├── 1.png
+    └── 2.jpg
+```
+
+
+*Note:* compressed tar files (`.tgz`, `.tar.gz`, `.tar.bz2`, etc) are not supported
 
 ## Manifest file
 
@@ -20,7 +40,7 @@ The syntax of that file is as follows, in order:
 
 It is **important** to note that the first line in your manifest will be treated as the entry file into your specification (what is known across the world as `index.html`). Since the W3C uses its own baroque naming convention (`Overview.html`) that file gets renamed to that.
 
-## spec-generator
+### spec-generator
 
 Echidna will use the [spec-generator](https://github.com/w3c/spec-generator) if a line in the manifest 
 contains a space. The syntax of that line is as follows:
