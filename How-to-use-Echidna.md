@@ -18,7 +18,14 @@ curl 'https://labs.w3.org/echidna/api/request' --data 'url=<documentUrl>&decisio
 ```
 
 You may also want to publish a compound document. If that's the case, you can submit a manifest instead of an html page. The documents **not** starting with '<' will be considered as manifests.
-Note: the first file listed in the manifest will be renamed `Overview.html`
+Note: the first file listed in the manifest will be renamed `Overview.html`.
+
+`url` may also point to a TAR file (uncompressed); its contents will be extracted on the server ([read more](https://github.com/w3c/echidna/wiki/Preparing-your-document#tar-file)).
+
+Finally, you can also send a TAR file directly to Echidna (instead of sending its public URL):
+```
+curl 'https://labs.w3.org/echidna/api/request' -F "tar=@/some/path/spec.tar" -F "decision=<decisionUrl>" -F "token=<token>"
+```
 
 The `POST` will return a unique identifier you can use to get the status of the request
 
