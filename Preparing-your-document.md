@@ -10,7 +10,7 @@ When your specification doesn't make use of additional resources, ie no images o
 
 Only the HTML document will get published if the checkers are happy.
 
-## Tar file
+## TAR file
 
 If your specification consists of more than one file, you can send a TAR file to Echidna containing at least the document named _Overview.html_ at its root.
 ```
