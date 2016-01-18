@@ -4,7 +4,6 @@ Echidna will automatically fetch the _source of the specification_ link given du
 2. a tar file, containing at least a HTML5 document named _Overview.html_
 3. a manifest file (anything that doesn't start with '<' will be considered a manifest file)
 
-
 ## Staged HTML5 document
 
 When your specification doesn't make use of additional resources, ie no images or external style sheets, and is ready to be published.
@@ -13,7 +12,7 @@ Only the HTML document will get published if the checkers are happy.
 
 ## Tar file
 
-If your specification consists of more than one file, you can send a tar file to Echidna containing at least the document named _Overview.html_ at its root.
+If your specification consists of more than one file, you can send a TAR file to Echidna containing at least the document named _Overview.html_ at its root.
 ```
 foobar.tar
 ├── Overview.html
@@ -26,6 +25,15 @@ foobar.tar
     └── 2.jpg
 ```
 
+You can either send the *URL* of the TAR file to Echidna:
+```
+curl 'https://labs.w3.org/echidna/api/request' --data 'url=https://foo.bar/spec.tar&decision=<decisionUrl>&token=<token>'
+```
+&hellip;or send the TAR file *itself* directly to Echidna (useful when you can't publish that file easily on a web server):
+```
+curl 'https://labs.w3.org/echidna/api/request' -F "tar=@/some/path/spec.tar" -F "decision=<decisionUrl>" -F "token=<token>"
+
+```
 
 *Note:* compressed tar files (`.tgz`, `.tar.gz`, `.tar.bz2`, etc) are not supported
 
