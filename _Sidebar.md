@@ -10,3 +10,4 @@
 * Hacking Echidna
   * [[Coding style guide]]
   * [[Coding practices guide]]
+  * [[Internal steps to publish|Step-interfaces]]
