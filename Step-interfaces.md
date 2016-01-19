@@ -1,3 +1,5 @@
+Steps in the publishing algorithm.  
+See also: [`app.js#L104`](https://github.com/w3c/echidna/blob/master/app.js#L104) and [`lib/orchestrator.js#L353`](https://github.com/w3c/echidna/blob/master/lib/orchestrator.js#L353).
 
 1. Retrieve documents
   - Inputs:
