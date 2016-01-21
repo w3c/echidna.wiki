@@ -71,3 +71,7 @@ The resulted output from the spec-generator will then be given to the checkers a
 gets redirected to https://www.w3.org/users/[USER_ID], or [user search](https://www.w3.org/users/search) form. This is the id associated with the W3C account of the individual, such as '56102', and it needs to appear in the markup:
 
 `<dd data-editor-id="6457">plh</dd>`
+
+Alternatively, you can get this data for anyone using the [dbwg person search](https://www.w3.org/2000/09/dbwg/person) and scraping the resulting page after search with `document.querySelector('#Content a').href.split('/').pop()`.
+
+Or more neatly, with the [W3C API](https://api.w3.org/doc).
