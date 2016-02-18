@@ -38,7 +38,7 @@ Echidna: learn how to verify signed files; store and manage public key(s) associ
 CSS WG: package their WD as a TAR file; sign it; manage private keys in a safe way (but as part of their CI system).
 
 **Pros:**  
-More secure. No need to publish anything publicly.
+More secure (yes? Same level of authentication is required to push to a GH repository anyway&hellip;). No need to publish anything publicly.
 
 **Cons:**  
 New dependencies on both ends on tools to sign and handle public/private keys. Support for SSH signing in Node.js? More complexity (handling keys).
