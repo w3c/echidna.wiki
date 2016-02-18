@@ -7,7 +7,7 @@ The workflows for their specs are different to the most of the rest of specs Ech
 
 # Options
 
-## 1. CSS WG to put WDs + Echidna manifests on their public site
+## 1a. CSS WG to put WDs + Echidna manifests on their public site
 
 **Changes required:**  
 No changes on the part of Echidna.  
@@ -20,6 +20,11 @@ No TAR'ing, no signing.
 **Cons:**  
 Changes required in CSS WG's CI.  
 Same level of security we have right now for other WGs: known location + token.
+
+## 1b. Start using a new GH repo just to publish WDs
+
+Similar to the option above, but if the CSS WG doesn't want to *pollute* `drafts.csswg.org` with manifests, WDs, etc, we could have a separate GH repo for that.  
+If the CI system can simply commit snapshots to that repo, Echidna will take it up from there, *exactly as it does now for other groups*.
 
 ## 2. CSS WG to send signed TAR to Echidna
 
