@@ -19,7 +19,7 @@ No TAR'ing, no signing.
 
 **Cons:**  
 Changes required in CSS WG's CI.  
-Less &ldquo;secure&rdquo; (ie, the same level of security we have right now for other WGs).
+Less &ldquo;secure&rdquo; (ie, the same level of security we have right now for other WGs: known location + token).
 
 ## 2. CSS WG to send signed TAR to Echidna
 
