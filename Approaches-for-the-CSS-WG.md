@@ -52,4 +52,4 @@ None or minimal in Echidna *per se* (auth would be managed before HTTP requests 
 Reuses existing authentication mechanism on `w3.org`, and existing W3C accounts (no need to generate/store keys).
 
 **Cons:**  
-Basic HTTP auth feels wrong.
+Is basic HTTP auth a good mechanism?
