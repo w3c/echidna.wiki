@@ -36,7 +36,7 @@ New dependencies on both ends on tools to sign and handle public/private keys. S
 ## 3. CSS WG to send TAR to Echidna, authenticating with a W3C account
 
 **Changes required:**  
-None or minimal in Echidna ''per se'' (auth would be managed before HTTP requests get to Echidna?).
+None or minimal in Echidna *per se* (auth would be managed before HTTP requests get to Echidna?).
 
 **Pros:**  
 Reuses existing authentication mechanism on `w3.org`, and existing W3C accounts (no need to generate/store keys).
