@@ -46,7 +46,7 @@ The syntax of that file is as follows, in order:
 - if the link contains a whitespace, use the spec-generator tool (see below)
 - otherwise it will be a relative link to be fetched and published
 
-It is **important** to note that the first line in your manifest will be treated as the entry file into your specification (what is known across the world as `index.html`). Since the W3C uses its own baroque naming convention (`Overview.html`) that file gets renamed to that.
+It is **important** to note that the first line in your manifest will be treated as the entry file into your specification. Its name is not relevant (it will be renamed `Overview.html` by the system before publication).
 
 ### spec-generator
 
