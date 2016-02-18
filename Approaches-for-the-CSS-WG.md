@@ -52,4 +52,4 @@ None or minimal in Echidna *per se* (auth would be managed before HTTP requests 
 Reuses existing authentication mechanism on `w3.org`, and existing W3C accounts (no need to generate/store keys).
 
 **Cons:**  
-Is basic HTTP auth a good mechanism?
+For authentication, needs a W3C Account for each person able to publish. For authentication a shared token or ACL allowing the operation.
