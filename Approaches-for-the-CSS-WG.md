@@ -15,7 +15,7 @@ If the CSS WG doesn't want to *pollute* `drafts.csswg.org` with manifests, WDs, 
 If the CI system can simply commit snapshots to that repo, Echidna will take it up from there, *exactly as it does now for other groups*.
 
 How to manage dozens of specs on one single GH repo?  
-We could have one spec per subdirectory. Either Travis of the CSSWG's own CI system (currently in place) would submit the files under one specific directory; depending on the spec that has been updated.
+We could have one spec per subdirectory. The CSSWG's own CI system (currently in place) would submit the files under one specific directory; depending on the spec that has been updated.
 
 ### 1b. CSS WG to put WDs + Echidna manifests on their public site
 
