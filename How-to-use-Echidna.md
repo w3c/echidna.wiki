@@ -1,18 +1,19 @@
 # Check your document using Specberus
 
-Make sure your document passes [Specberus](http://www.w3.org/2014/10/pubrules/) with the default options and WD profile.
+Make sure your document passes [Specberus](https://labs.w3.org/pubrules/) with the `Echidna` option and `WD` or `WG-NOTE` profile.
 
 # Group decision
 
-Every publication needs to point to the Working Group decision to publish, per the 2014 Process: "must record the group's decision to request publication. Consensus is not required, as this is a procedural step".
-
-# Token
-
-To use the automated publication workflow system, you first need to get a token associated with a specification. Ask your team contact to [generate a token](https://github.com/w3c/echidna/wiki/Token-creation) for your specification. 
+Every publication needs to point to the Working Group decision to publish, per the 2015 Process: "must record the group's decision to request publication. Consensus is not required, as this is a procedural step".
 
 # Request a publication
 
 ## URL or manifest
+
+### Token
+
+To use the automated publication workflow system, you first need to get a token associated with a specification. Ask your team contact to [generate a token](https://github.com/w3c/echidna/wiki/Token-creation) for your specification. 
+
 Once you have a document, a Group decision, and a token, you can submit your document via a `POST`:
 ```
 curl 'https://labs.w3.org/echidna/api/request' --data 'url=<documentUrl>&decision=<decisionUrl>&token=<token>'
@@ -46,9 +47,8 @@ GET http://labs.w3.org/echidna/api/status?id=<id>
 ```
 
 # Current limitations
-- only ordinary Working Drafts (**no** FPWD, LC, CR, PR, or REC)
-- previous version must be a FPWD or ordinary WDs (ie no LCWD)
+- only ordinary Working Drafts and ordinary Notes (**no** FPWD, FPWG-Note, LC, CR, PR, or REC)
+- previous version must be a FPWD, ordinary WDs or Notes (ie no LCWD)
 - only documents using the HTML5 format (no HTML4 or XHTML 1 documents)
-- only normative documents
 - only documents published under the September 1, 2015 process document
 - no change of Group or shortname
