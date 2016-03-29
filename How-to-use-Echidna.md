@@ -12,6 +12,7 @@ To use the automated publication workflow system, you first need to get a token 
 
 # Request a publication
 
+## URL or manifest
 Once you have a document, a Group decision, and a token, you can submit your document via a `POST`:
 ```
 curl 'https://labs.w3.org/echidna/api/request' --data 'url=<documentUrl>&decision=<decisionUrl>&token=<token>'
@@ -20,14 +21,17 @@ curl 'https://labs.w3.org/echidna/api/request' --data 'url=<documentUrl>&decisio
 You may also want to publish a compound document. If that's the case, you can submit a manifest instead of an html page. The documents **not** starting with '<' will be considered as manifests.
 Note: the first file listed in the manifest will be renamed `Overview.html`.
 
-`url` may also point to a TAR file (uncompressed); its contents will be extracted on the server ([read more](https://github.com/w3c/echidna/wiki/Preparing-your-document#tar-file)).
+The `POST` will return a unique identifier you can use to get the status of the request.
 
-Finally, you can also send a TAR file directly to Echidna (instead of sending its public URL):
-```
-curl 'https://labs.w3.org/echidna/api/request' -F "tar=@/some/path/spec.tar" -F "decision=<decisionUrl>" -F "token=<token>"
-```
+## TAR file
 
-The `POST` will return a unique identifier you can use to get the status of the request
+You can also send a TAR file directly to Echidna its contents will be extracted on the server ([read more](https://github.com/w3c/echidna/wiki/Preparing-your-document#tar-file)):
+```
+curl 'https://labs.w3.org/echidna/api/request' --user '<username>:<password>' -F "tar=@/some/path/spec.tar" -F "decision=<decisionUrl>"
+```
+**Note**: If you want to submit a tar to Echidna, the request must be authenticated with your `<username>` and `<password>`. You must also be participating in the group delivering the specification.
+
+Like the previous method, the `POST` will return a unique identifier **if** the request has been correctly authenticated.
 
 # Result of the request
 ## Email notification
