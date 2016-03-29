@@ -6,7 +6,7 @@ To start using the system, you will need:
 
 1. to [[prepare your document|Preparing-your-document]].
 
-2. to get a [[token for your specification|Token creation]].
+2. to get a [[token for your specification|Token creation]] _or_ to have a W3C account participating in a WG
 
 Once you're done with the steps above, you're ready to [[use Echidna|How to use Echidna]].
 
