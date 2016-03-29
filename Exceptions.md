@@ -13,7 +13,7 @@ Exceptions are granted via [a `lib/exceptions.json` file](https://github.com/w3c
 These are two examples of valid configuration:
 
 ```json
-{"hr-time-2": [
+{"^hr-time-2$": [
     {"type": "at-rule",
      "rule": "validation.css"},
     {"rule": "validation.html"}
@@ -21,7 +21,7 @@ These are two examples of valid configuration:
 ```
 
 ```json
-{"webrtc": [
+{"^webrtc$": [
     {"rule": "headers.copyright"}
 ]}
 ```
