@@ -17,7 +17,7 @@ See also: [`app.js#L104`](https://github.com/w3c/echidna/blob/master/app.js#L104
     - Status: ok, failure, error
     - Errors
 
-4. Get metadata
+4. [Get metadata](https://github.com/w3c/echidna/wiki/Metadata-extracted-from-the-document)
   - Inputs:
     - Document temporary location
   - Outputs:
