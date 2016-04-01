@@ -1,4 +1,4 @@
-Echidna will automatically fetch the _source of the specification_ link given during the token registration step by the Team Contact. It expects to retrieve 3 possible resources:
+Echidna will automatically fetch the _source of the specification_ link given during the token registration step by the Team Contact. It expects to retrieve one of the three possible resources:
 
 1. a staged HTML5 document, which will handed down to the checkers before publication
 2. a tar file, containing at least a HTML5 document named _Overview.html_
