@@ -6,7 +6,7 @@ Echidna will automatically fetch the _source of the specification_ link given du
 
 ## Staged HTML5 document
 
-When your specification doesn't make use of additional resources, ie no images or external style sheets, and is ready to be published.
+When your specification doesn't make use of additional resources, ie no images or external style sheets, and is ready to be published. The document needs to be somewhere publicly available on the web (github.io, personal web server, etc).
 
 Only the HTML document will get published if the checkers are happy.
 
@@ -32,6 +32,17 @@ curl 'https://labs.w3.org/echidna/api/request' --user '<username>:<password>' -F
 ```
 
 *Note:* compressed tar files (`.tgz`, `.tar.gz`, `.tar.bz2`, etc) are not supported
+
+### How to create a tar for Echidna
+The following command will create `/tmp/foobar.tar` containing a file `Overview.html`.
+```
+cd <path to your spec>
+tar cvf /tmp/foobar.tar Overview.html
+```
+If you need to create a tar containing multiple files:
+```
+tar cvf /tmp/foobar.tar <file1> <file2> ...
+```
 
 ## Manifest file
 
