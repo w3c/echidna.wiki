@@ -72,6 +72,15 @@ Here is a simple manifest line that will trigger the spec-generator with respec:
 
 The resulted output from the spec-generator will then be given to the checkers and eventually published.
 
+### Example of manifest
+
+Let's say your manifest is located at http://example.org/foobar/manifest.txt, all the files listed in there are expected to be relative to that manifest. So if you have the following manifest:
+```
+index.html
+images/manifest-src-directive.svg
+```
+echidna will download http://example.org/foobar/index.html and http://example.org/foobar/images/manifest-src-directive.svg
+
 # data-editor-id
 
 [Specberus](http://www.w3.org/2014/10/pubrules/) (the replacement for the current pubrules checker)  will expect you to add editor ids in your document. You can find those using [myprofile](https://www.w3.org/users/myprofile), which
