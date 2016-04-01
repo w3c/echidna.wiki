@@ -48,7 +48,8 @@ tar cvf /tmp/foobar.tar <file1> <file2> ...
 
 When your specification does make use of additional resources, ie images or external style sheets. Echidna is expected to download all of the additional resources listed in the manifest and publish them all.
 
-The syntax of that file is as follows, in order:
+The manifest file is simply a list of the resources needed to publish your document, one line per resource.
+Notes:
 - Use `# ...` to comment part of a line, it will be ignored by the parser
 - if the link contains a whitespace, use the spec-generator tool (see below)
 - otherwise it will be a relative link to be fetched and published
