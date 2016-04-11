@@ -1,6 +1,7 @@
 # Check your document using Specberus
 
 Make sure your document passes [Specberus](https://labs.w3.org/pubrules/) with the `Echidna` option and `WD` or `WG-NOTE` profile.
+If your document is a non REC-track document, check the option "Rec-track status, but document is not really on Rec-track."
 
 # Group decision
 
