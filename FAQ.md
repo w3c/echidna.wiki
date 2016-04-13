@@ -25,8 +25,8 @@ Forking a project and submitting a <abbr title="Pull request">PR</abbr> to fix t
 #### But, wait. I use [spec-generator](https://github.com/w3c/spec-generator) for my documents. What about me?
 We've got your back. Some limited support for spec-generator is available at this stage. You should publish using a `manifest` file, and [[tweak it in a special way|How-to-use-Echidna-with-ReSpec-and-GitHub]].
 
-#### What about other preprocessors, like Bikeshed or Anolis?
-Those two seem to be losing traction, compared to spec-generator. If you *have* to use any of those, please do talk to us and we'll try to help.
+#### What about other preprocessors?
+If you use any of those, please talk to us and we'll see what we can do.
 
 #### I have great ideas to improve this system. Who will listen?
 [We will](mailto:public-pubrules-comments@w3.org).
