@@ -9,6 +9,8 @@ Every publication needs to point to the Working Group decision to publish, per t
 
 # Request a publication
 
+The publication system works using [UTC](http://www.timeanddate.com/time/aboututc.html) (GMT/Zulu)-time. As such, the date of your document MUST match the UTC date.
+
 ## URL or manifest
 
 ### Token
