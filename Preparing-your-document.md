@@ -85,11 +85,10 @@ echidna will download http://example.org/foobar/index.html and http://example.or
 
 # data-editor-id
 
-[Specberus](http://www.w3.org/2014/10/pubrules/) (the replacement for the current pubrules checker)  will expect you to add editor ids in your document. You can find those using [myprofile](https://www.w3.org/users/myprofile), which
-gets redirected to https://www.w3.org/users/[USER_ID], or [user search](https://www.w3.org/users/search) form. This is the id associated with the W3C account of the individual, such as '56102', and it needs to appear in the markup:
+[Specberus](http://www.w3.org/2014/10/pubrules/) (the replacement for the current pubrules checker)  will expect you to add editor ids in your document. This is the id associated with the W3C account of the individual, such as '56102', and it needs to appear in the markup:
 
 `<dd data-editor-id="6457">plh</dd>`
 
-Alternatively, you can get this data for anyone using the [dbwg person search](https://www.w3.org/2000/09/dbwg/person) and scraping the resulting page after search with `document.querySelector('#Content a').href.split('/').pop()`.
+You can find your own id using [myprofile](https://www.w3.org/users/myprofile), which gets redirected to https://www.w3.org/users/[USER_ID]. Alternatively, you can get this data for anyone using the [dbwg person search](https://www.w3.org/2000/09/dbwg/person) and scraping the resulting page after search with `document.querySelector('#Content a').href.split('/').pop()`.
 
 Or more neatly, with the [W3C API](https://api.w3.org/doc).
