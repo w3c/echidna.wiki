@@ -11,9 +11,9 @@ Every publication needs to point to the Working Group decision to publish, per t
 
 The publication system works using [UTC](http://www.timeanddate.com/time/aboututc.html) (GMT/Zulu)-time. As such, the date of your document MUST match the UTC date.
 
-## URL or manifest
+Two options are available to send a request to Echidna. You can either submit a URL/manifest *or* a TAR file.
 
-### Token
+## URL or manifest
 
 To use the automated publication workflow system, you first need to get a token associated with a specification. Ask your team contact to [generate a token](https://github.com/w3c/echidna/wiki/Token-creation) for your specification. 
 
