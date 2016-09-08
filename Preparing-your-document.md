@@ -25,7 +25,7 @@ foobar.tar
     └── 2.jpg
 ```
 
-You can either send the TAR file  directly to Echidna (useful when you can't publish that file easily on a web server):
+You can send the TAR file directly to Echidna (useful when you can't publish that file easily on a web server):
 ```
 curl 'https://labs.w3.org/echidna/api/request' --user '<username>:<password>' -F "tar=@/some/path/spec.tar" -F "decision=<decisionUrl>"
 
