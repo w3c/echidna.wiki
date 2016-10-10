@@ -28,14 +28,16 @@ Note: the first file listed in the manifest will be renamed `Overview.html`.
 The `POST` will return a unique identifier you can use to get the status of the request.
 
 ## Using Echidna publication without CURL
-If you don't use curl, you may use an online tool such as HURL: https://www.hurl.it/
+
+If you don't use curl, you may use an online tool such as [HURL](https://www.hurl.it/).
 Just fill in the online form using the POST command with URL 
-https://labs.w3.org/echidna/api/request
+'https://labs.w3.org/echidna/api/request'
 and the following 3 parameters:  (url =<documentUrl>, decision=<decisionUrl>, token=<token>)
 
 Another alternative is to use an Addon Browser:
-a) For Firefox 'http Requester' https://addons.mozilla.org/fr/firefox/addon/httprequester/
-b) for  Chrome 'Request Maker' http://requestmaker.com/
+1. For Firefox '[http Requester](https://addons.mozilla.org/fr/firefox/addon/httprequester/)'
+2. for  Chrome '[Request Maker](http://requestmaker.com/)'
+
 Both Addons Browser are command line with the URL + the 3 parameters (url, decision et token). 
 
 ## TAR file
