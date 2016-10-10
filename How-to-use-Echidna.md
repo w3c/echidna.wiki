@@ -33,8 +33,7 @@ Just fill in the online form using the POST command with URL
 https://labs.w3.org/echidna/api/request
 and the following 3 parameters:  (url =<documentUrl>, decision=<decisionUrl>, token=<token>)
 
-Another Alternative is to use an Addon Browser
-
+Another Alternative is to use an Addon Browser:
 a) For Firefox 'http Requester' https://addons.mozilla.org/fr/firefox/addon/httprequester/
 b) for  Chrome 'Request Maker' http://requestmaker.com/
 Both Addon Browsers are command line with the URL + the 3 parameters (url, decision et token). 
