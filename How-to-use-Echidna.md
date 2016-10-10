@@ -36,7 +36,7 @@ and the following 3 parameters:  (url =<documentUrl>, decision=<decisionUrl>, to
 Another alternative is to use an Addon Browser:
 a) For Firefox 'http Requester' https://addons.mozilla.org/fr/firefox/addon/httprequester/
 b) for  Chrome 'Request Maker' http://requestmaker.com/
-Both Addon Browsers are command line with the URL + the 3 parameters (url, decision et token). 
+Both Addons Browser are command line with the URL + the 3 parameters (url, decision et token). 
 
 ## TAR file
 
