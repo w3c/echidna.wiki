@@ -1,0 +1,1 @@
+The documentation for Bikeshed and Echidna is maintained in the [Bikeshed documentation](https://tabatkins.github.io/bikeshed/#cli-echidna).
