@@ -4,6 +4,7 @@
   * [[Token creation]]
   * [[How to use Echidna]]
   * [[How to use Echidna with ReSpec and GitHub]]
+  * [[How to use Echidna with Bikeshed and GitHub]]
   * [[Setting up Echidna as a GitHub hook]]
   * [[Exceptions]]
   * [[FAQ]]
