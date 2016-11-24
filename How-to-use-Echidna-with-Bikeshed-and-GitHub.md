@@ -1,1 +1,1 @@
-The documentation for Bikeshed and Echidna is maintained in the [Bikeshed documentation](https://tabatkins.github.io/bikeshed/#cli-echidna).
+The documentation for Bikeshed and Echidna is maintained in the [Bikeshed documentation](https://tabatkins.github.io/bikeshed/#cli-echidna). See also the [Travis CI steps](https://tabatkins.github.io/bikeshed/#travis-ci).
