@@ -1,12 +1,14 @@
 Welcome to Echidna!
 
-Echidna, together with a few related sub-projects and tools, is **the <abbr title="World Wide Web Consortium">W3C</abbr>'s new automated publication system** for technical reports.
+Echidna, together with a few related sub-projects and tools, is **the <abbr title="World Wide Web Consortium">W3C</abbr>'s automated publication system** for technical reports.
 
 To start using the system, you will need:
 
-1. to [[prepare your document|Preparing-your-document]].
+1. to make sure your type of document is [[supported by this system|How-to-use-Echidna#current-limitations]].
 
-2. to get a [[token for your specification|Token creation]] _or_ to have a W3C account participating in a WG
+2. to [[prepare your document|Preparing-your-document]].
+
+3. to get a [[token for your specification|Token creation]] _or_ to have a W3C account participating in a WG
 
 Once you're done with the steps above, you're ready to [[use Echidna|How to use Echidna]].
 
