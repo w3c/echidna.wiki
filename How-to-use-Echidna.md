@@ -63,6 +63,16 @@ Another way to check the status of the request is to query `/api/status` with th
 GET http://labs.w3.org/echidna/api/status?id=<id>
 ```
 
+## Rehearse publication (&ldquo;dry run&rdquo;)
+
+Set the optional argument `dry-run` to `'true'` (case-insensitive string) to rehearse publication of a document, avoiding noise in [`public-tr-notifications/`](https://lists.w3.org/Archives/Public/public-tr-notifications/) and *not* publishing it actually.
+
+```bash
+curl 'https://labs.w3.org/echidna/api/request' --data 'url=<URL>&decision=<DEC>&token=<TOK>' -d 'dry-run=true'
+```
+
+With a dry run, the document is *not* published, and *no* e-mail notification is sent: the only way to check results is then via [the `status` method](#apistatus) of the API.
+
 # Current limitations
 - only ordinary Working Drafts and ordinary Notes (**no** FPWD, FPWG-Note, LC, CR, PR, or REC)
 - previous version must be a FPWD, ordinary WDs or Notes (ie no LCWD)
