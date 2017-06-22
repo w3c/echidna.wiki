@@ -68,7 +68,9 @@ Welcome back! now that you have all the things above, you can finally proceed to
 
 5. Ok! now run the following using curl. You will need:
 
-   * `url=`: the URL to your echidna config on GitHub, as served from GitHub pages (usually `http://w3c.github.io/YourSpecName/ECHIDNA`). 
+   * `url=`: the URL to your echidna config on GitHub.
+    Note: provide the URL of the actual manifest, not the GitHub HTML view of it.
+    Example: Use https://w3c.github.io/YourSpecName/ECHIDNA rather than https://github.com/w3c/YourSpecName/ECHIDNA
    * `decision=`: URL to the working group decision on a w3c mailing list.
    * `token=` the token you got from the W3C. 
  
