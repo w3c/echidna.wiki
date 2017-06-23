@@ -7,7 +7,7 @@ For this you will need:
    - The following `.travis.yml` in your repo, in the branch you wish to 
 publish from (suitably modified)
    - [Travis CI](https://travis-ci.org/) integration activated for that repo;
-FYI you can activate the Travis CI service from your GitHub repo UI under `Settings > Webhooks & services`; this requires the intervention from someone who has admin access (but it's just a button to push).
+FYI you can activate the Travis CI service from 'https://travis-ci.org/w3c/@@REPO@@.'.
 
 ```yml
 language: node_js
