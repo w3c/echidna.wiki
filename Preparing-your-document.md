@@ -1,8 +1,10 @@
 Echidna will automatically fetch the _source of the specification_ link given during the token registration step by the Team Contact. It expects to retrieve one of the three possible resources:
 
-1. a staged HTML5 document, which will handed down to the checkers before publication
-2. a tar file, containing at least a HTML5 document named _Overview.html_
-3. a manifest file (anything that doesn't start with '<' will be considered a manifest file)
+1. A staged HTML5 document, which will handed down to the checkers before publication
+1. A [tar file](https://en.wikipedia.org/wiki/Tar_(computing)), containing at least a HTML5 document named `Overview.html`
+1. A manifest file (anything that does *not* start with `<` will be considered a manifest file)
+
+(Manifest detection assumes that a valid HTML5 document has a *doctype* at the very beginning, so Echidna looks at the first character and checks if it's a `<` or not, to distinguish those two cases.)
 
 ## Staged HTML5 document
 
