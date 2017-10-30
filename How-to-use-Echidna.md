@@ -22,7 +22,7 @@ Once you have a document, a Group decision, and a token, you can submit your doc
 curl 'https://labs.w3.org/echidna/api/request' --data 'url=<documentUrl>&decision=<decisionUrl>&token=<token>'
 ```
 
-You may also want to publish a compound document. If that's the case, you can submit a manifest instead of an html page. The documents **not** starting with '<' will be considered as manifests.
+You may also want to publish a compound document. If that's the case, you can submit a [manifest](https://github.com/w3c/echidna/wiki/Preparing-your-document#manifest-file) instead of an html page. The documents **not** starting with '<' will be considered as manifests.
 Note: the first file listed in the manifest will be renamed `Overview.html`.
 
 The `POST` will return a unique identifier you can use to get the status of the request.
