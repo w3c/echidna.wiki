@@ -3,14 +3,16 @@
 ## Pain points
 
 1. Bikeshed, as opposed to Respec, isn't producing Echidna-ready snapshots (**or is it?**)
-   * SotD must be removed from all pages in multiple-page versions of spec (ie, HTML5*)
+   * SotD must be removed from all pages in multi-page versions of specs (ie, the HTML5 spec)
    * SotD must be tweaked in other ways
    * Publication date must be changed
    * Order of style sheets must be changed
    * &vellip;?
 1. Because of that, spec-generator doesn't support Bikeshed
-1. We currently maintain a double mechanism of authentication (token + URI / W3C credentials + TAR)
-1. We're not sure we can trust Travis with W3C credentials (even if they're encrypted) &mdash; **can we?**
+1. We currently maintain a double mechanism of authentication  
+(token + URI / W3C credentials + TAR)
+1. We're not sure we can trust Travis with W3C credentials  
+(even if they're encrypted) &mdash; **can we?**
 
 ## Proposed alternative solutions
 
