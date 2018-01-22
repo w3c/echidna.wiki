@@ -97,3 +97,8 @@ Or more neatly, with the [W3C API](https://api.w3.org/doc).
 
 # `data-deliverer`
 
+In the case of **working group notes** only, [metadata about the group(s) reponsible for the spec is needed, too](https://www.w3.org/pubrules/doc/rules/?profile=WG-NOTE#delivererID):
+
+    <p data-deliverer="@@ID1@@,@@ID2@@,...">
+
+ID(s) being the numeric identifier(s) of the corresponding group(s).
