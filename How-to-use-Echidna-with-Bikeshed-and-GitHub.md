@@ -1,1 +1,3 @@
 The documentation for Bikeshed and Echidna is maintained in the [Bikeshed documentation](https://tabatkins.github.io/bikeshed/#cli-echidna). See also the [Travis CI steps](https://tabatkins.github.io/bikeshed/#travis-ci).
+
+If you're looking to auto-deploy your generated document to a GitHub branch (eg gh-pages), check out [Auto-deploying built products to gh-pages with Travis](https://gist.github.com/domenic/ec8b0fc8ab45f39403dd)
