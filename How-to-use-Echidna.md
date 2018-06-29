@@ -1,6 +1,6 @@
 # Check your document using Specberus
 
-Make sure your document passes [Specberus](https://labs.w3.org/pubrules/) with the `Echidna` option and `WD` or `WG-NOTE` profile.
+Make sure your document passes [Specberus](https://labs.w3.org/pubrules/) with the `Echidna` option and `WD`, `CR` or `WG-NOTE` profile.
 If your document is a non REC-track document, check the option "Rec-track status, but document is not really on Rec-track."
 
 # Group decision
@@ -74,8 +74,8 @@ curl 'https://labs.w3.org/echidna/api/request' --data 'url=<URL>&decision=<DEC>&
 With a dry run, the document is *not* published, and *no* e-mail notification is sent: the only way to check results is then via [the `status` method](#apistatus) of the API.
 
 # Current limitations
-- only ordinary Working Drafts and ordinary Notes (**no** FPWD, FPWG-Note, LC, CR, PR, or REC)
-- previous version must be a FPWD, ordinary WDs or Notes (ie no LCWD)
+- only Candidate Recommendations, ordinary Working Drafts and ordinary Notes (**no** FPWD, FPWG-Note, LC, PR, or REC)
+- previous version must be a FPWD, CR, ordinary WDs or Notes (ie no LCWD)
 - only documents using the HTML5 format (no HTML4 or XHTML 1 documents)
 - only documents published under the September 1, 2015 process document
 - no change of Group or shortname
