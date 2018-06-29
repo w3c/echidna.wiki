@@ -8,6 +8,8 @@ You will need the following:
 2. A token from the W3C. 
 3. The "editor ID"  of each editor of the spec.
 
+If you are updating a CR, you need to know if the update contains substantives changes or not.
+
 ## Working Group Approval
 
 In order to publish your document using the new process, you need to get consensus in your Working Group. You get this by emailing your group's mailing list. See, for example, how [approval was requested for the WebApps WG](https://lists.w3.org/Archives/Public/public-webapps/2014JulSep/0627.html).
@@ -73,6 +75,7 @@ Welcome back! now that you have all the things above, you can finally proceed to
     Example: Use https://w3c.github.io/YourSpecName/ECHIDNA rather than https://github.com/w3c/YourSpecName/ECHIDNA
    * `decision=`: URL to the working group decision on a w3c mailing list.
    * `token=` the token you got from the W3C. 
+   * `editorial=`: optional parameter only used for CR updates. It specifies if the new CR has editorial changes only or if there are substantive changes, thus requiring a new director's approval and call for exclusion → `true` if it's editorial only (default value `false).
  
    Got 'em? Good! now replace all the bits below... 
 
