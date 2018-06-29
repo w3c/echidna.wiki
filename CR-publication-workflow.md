@@ -1,4 +1,4 @@
-Starting from July 2, 2018, Echidna is able to publish Candidate Recommendations. This page describes the different requirements you need to fulfill before submitting your CR to Echidna.
+Starting July 2, 2018, Echidna is able to publish Candidate Recommendations. This page describes the different requirements you need to fulfill before submitting your CR to Echidna.
 
 ## Types of Candidate Recommendations
 
@@ -7,7 +7,7 @@ Echidna can publish:
 * CR update with substantive changes
 * CR update with editorial changes only
 
-The first two cases require the Director's and communication team's approval and will also trigger a new Call for Exclusion.
+The first two cases require the Director's and Communication team's approval and will also trigger a new Call for Exclusion.
 If you just publish a CR update with editorial changes only, you don't need the approvals and can submit your document to Echidna directly.
 
 ![CR publication workflow](https://user-images.githubusercontent.com/1696128/41649309-60ba764c-748c-11e8-9ad8-767ae0ae7f18.jpg)
