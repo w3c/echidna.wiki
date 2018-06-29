@@ -34,6 +34,8 @@ Just fill in the online form using the POST command with URL
 'https://labs.w3.org/echidna/api/request'
 and the following 3 parameters:  (url =<documentUrl>, decision=<decisionUrl>, token=<token>)
 
+An optional parameter for editorial CR update is available too (editorial=true).
+
 Another alternative is to use an Addon Browser:
 
 1. For Firefox '[http Requester](https://addons.mozilla.org/fr/firefox/addon/httprequester/)'
