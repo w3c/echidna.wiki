@@ -27,5 +27,5 @@ Once the transition is approved, you will need to send the draft transition to `
 After you get all the necessary approvals, you can submit your document to Echidna as described in the [wiki](https://github.com/w3c/echidna/wiki).
 When updating a CR, Echidna will assume it contains substantive changes by default. If you are only adding editorial changes, you can skip the transition/draft announcement steps by adding the following parameter `editorial=true` to your request, e.g.
 ```
-curl 'https://labs.w3.org/echidna/api/request' --data 'url=<documentUrl>&decision=<decisionUrl>&token=<token>&editorial=false'
+curl 'https://labs.w3.org/echidna/api/request' --data 'url=<documentUrl>&decision=<decisionUrl>&token=<token>&editorial=true'
 ```
