@@ -18,6 +18,10 @@ The transition requests are now managed at https://github.com/w3c/transitions. T
 
 Note: it's _important_ that the title of the issue ends with the shortname of your specification. That's how Echidna will find the right issue when processing your request.
 
+Examples:
+* https://github.com/w3c/transitions/issues/58
+* https://github.com/w3c/transitions/issues/59
+
 ## Draft announcement to the members
 
 Once the transition is approved, you will need to send the draft transition to `w3t-comm@w3.org`. After a careful review of the draft, the Communication team will approve it by commenting on the GitHub issue 'Draft transition approved.'.
