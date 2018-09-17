@@ -79,5 +79,5 @@ With a dry run, the document is *not* published, and *no* e-mail notification is
 - only Candidate Recommendations, ordinary Working Drafts and ordinary Notes (**no** FPWD, FPWG-Note, LC, PR, or REC)
 - previous version must be a FPWD, CR, ordinary WDs or Notes (ie no LCWD)
 - only documents using the HTML5 format (no HTML4 or XHTML 1 documents)
-- only documents published under the September 1, 2015 process document
+- only documents published under the September 1, 2015 (or after) process document
 - no change of Group or shortname
