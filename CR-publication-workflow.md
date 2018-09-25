@@ -1,4 +1,4 @@
-# _**### * **_Starting July 2, 2018, Echidna is able to publish Candidate Recommendations. This page describes the different requirements you need to fulfill before submitting your CR to Echidna.
+Starting July 2, 2018, Echidna is able to publish Candidate Recommendations. This page describes the different requirements you need to fulfill before submitting your CR to Echidna.
 
 ## Types of Candidate Recommendations
 
