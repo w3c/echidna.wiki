@@ -34,7 +34,9 @@ Just fill in the online form using the POST command with URL
 'https://labs.w3.org/echidna/api/request'
 and the following 3 parameters:  (url =<documentUrl>, decision=<decisionUrl>, token=<token>)
 
-An optional parameter for editorial CR update is available too (editorial=true).
+Other optional parameters:
+* editorial CR updates (`editorial=true`)
+* send notifications to other email addresses (`cc=foo@bar.com,foo1@bar1.com`)
 
 Another alternative is to use an Addon Browser:
 
