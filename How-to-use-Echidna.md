@@ -34,10 +34,6 @@ Just fill in the online form using the POST command with URL
 'https://labs.w3.org/echidna/api/request'
 and the following 3 parameters:  (url =<documentUrl>, decision=<decisionUrl>, token=<token>)
 
-Other optional parameters:
-* editorial CR updates (`editorial=true`)
-* send notifications to other email addresses (`cc=foo@bar.com,foo1@bar1.com`)
-
 Another alternative is to use an Addon Browser:
 
 1. For Firefox '[http Requester](https://addons.mozilla.org/fr/firefox/addon/httprequester/)'
@@ -54,6 +50,13 @@ curl 'https://labs.w3.org/echidna/api/request' --user '<username>:<password>' -F
 **Note**: If you want to submit a tar to Echidna, the request must be authenticated with your `<username>` and `<password>`. You must also be participating in the group delivering the specification.
 
 Like the previous method, the `POST` will return a unique identifier **if** the request has been correctly authenticated.
+
+## Optional parameters
+
+The following parameters are optional to the `POST`:
+* editorial CR updates (`editorial=true`)
+* send notifications to other email addresses (`cc=foo@bar.com,foo1@bar1.com`)
+
 
 # Result of the request
 ## Email notification
