@@ -51,7 +51,7 @@ Welcome back! now that you have all the things above, you can finally proceed to
 
    ```TEXT 
    # ECHIDNA configuration
-   index.html?specStatus=WD;shortName=appmanifest respec
+   index.html?specStatus=WD&shortName=appmanifest respec
    images/manifest-src-directive.svg
    ```
 
