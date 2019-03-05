@@ -66,7 +66,7 @@ Welcome back! now that you have all the things above, you can finally proceed to
 
 4. Run your spec over the [new PubRules](https://labs.w3.org/pubrules/) and fix all the errors. PubRules won't accept a raw ReSpec document, so you can basically modify the following to suit your document: 
 
-   https://labs.w3.org/spec-generator/?type=respec&url=https://w3c.github.io/linkToYourSpec/?specStatus=WD;shortName=theShortName
+   https://labs.w3.org/spec-generator/?type=respec&url=https://w3c.github.io/linkToYourSpec/%3FspecStatus%3DWD%26shortName%3DtheShortName
 
 5. Ok! now run the following using curl. You will need:
 
