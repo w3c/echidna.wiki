@@ -6,8 +6,8 @@ For this you will need:
    - Everything set up as per [Using Echidna with ReSpec](https://github.com/w3c/echidna/wiki/How-to-use-Echidna-with-ReSpec-and-GitHub). 
    - The following `.travis.yml` in your repo, in the branch you wish to 
 publish from (suitably modified)
-   - [Travis CI](https://travis-ci.org/) integration activated for that repo;
-FYI you can activate the Travis CI service from 'https://travis-ci.org/w3c/@@REPO@@.'.
+   - [Travis CI](https://travis-ci.com/) integration activated for that repo;
+FYI you can activate the Travis CI service from 'https://travis-ci.com/w3c/@@REPO@@.'.
 
 ```yml
 language: node_js
@@ -63,7 +63,7 @@ travis lint .travis.yml
 
 That's all! With that in place, every commit you make to that branch 
 gets you published in TR. You can see the build status at 
-https://travis-ci.org/USER/REPO (e.g. https://travis-ci.org/w3c/manifest). 
+https://travis-ci.com/USER/REPO (e.g. https://travis-ci.com/w3c/manifest). 
 
 Note that this can sometimes be slow, but it'll work eventually.
 
