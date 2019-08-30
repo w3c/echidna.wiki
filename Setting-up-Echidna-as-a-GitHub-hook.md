@@ -44,7 +44,7 @@ The latter `secure` line is actually the encrypted token that you were given to 
 Basically, you install the travis tool (`gem install travis --no-rdoc --no-ri`), then run:
 
 ```bash
-travis encrypt TOKEN=your.beautiful.token
+travis encrypt --pro TOKEN=your.beautiful.token
 ```
 
 This will respond with:
