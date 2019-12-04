@@ -86,3 +86,4 @@ With a dry run, the document is *not* published, and *no* e-mail notification is
 - only documents using the HTML5 format (no HTML4 or XHTML 1 documents)
 - only documents published under the September 1, 2015 (or after) process document
 - no change of Group or shortname
+- for CR publications, a transition request can be used for one and only one CR. Indeed Echidna processes a document one by one and after a CR is published, it closes the transition request issue, which then cannot be reused for other documents
