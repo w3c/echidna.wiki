@@ -29,7 +29,7 @@ The `POST` will return a unique identifier you can use to get the status of the 
 
 ## Using Echidna publication without CURL
 
-If you don't use curl, you may use an online tool such as [HURL](https://www.hurl.it/).
+If you don't use curl, you may use an online tool such as [apirequest.io](https://www.apirequest.io/).
 Just fill in the online form using the POST command with URL 
 'https://labs.w3.org/echidna/api/request'
 and the following 3 parameters:  (url =<documentUrl>, decision=<decisionUrl>, token=<token>)
