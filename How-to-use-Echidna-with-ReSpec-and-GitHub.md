@@ -70,7 +70,7 @@ You will also need to create a manifest:
 
 Once you are sure your document passes pubrules, you are ready to configure the [CI of your repository](https://github.com/w3c/echidna/wiki/Setting-up-Echidna-as-a-GitHub-hook).
 
-### by submitting a tar
+### or by submitting a tar
 
 If you don't want to rely on travis-ci or GitHub Actions, you can use the tar method to publish to Echidna.
 You will first need to prepare a [tar of your specification](https://github.com/w3c/echidna/wiki/Preparing-your-document#tar-file) (including all the resources needed). Note, that you will need to submit your document to [spec-generator](https://labs.w3.org/spec-generator/) first as Echidna will not know how to deal with a respec source document with the tar method.
