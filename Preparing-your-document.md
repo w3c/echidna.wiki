@@ -29,8 +29,11 @@ foobar.tar
 
 You can send the TAR file directly to Echidna (useful when you can't publish that file easily on a web server):
 ```
+# using the W3C credentials
 curl 'https://labs.w3.org/echidna/api/request' --user '<username>:<password>' -F "tar=@/some/path/spec.tar" -F "decision=<decisionUrl>"
 
+# or using the publication token
+curl 'https://labs.w3.org/echidna/api/request' -F "tar=@/some/path/spec.tar" -F "token=<token>" -F "decision=<decisionUrl>"
 ```
 
 *Note:* compressed tar files (`.tgz`, `.tar.gz`, `.tar.bz2`, etc) are not supported
