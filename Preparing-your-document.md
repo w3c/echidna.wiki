@@ -6,8 +6,6 @@ Echidna expects to retrieve one of the three possible resources:
 
 (Manifest detection assumes that a valid HTML5 document has a *doctype* at the very beginning, so Echidna looks at the first character and checks if it's a `<` or not, to distinguish those two cases.)
 
-*Note*: The last two options can only be used in a continuous integration environment (GitHub Actions and travis-ci)
-
 ## Staged HTML5 document
 
 When your specification doesn't make use of additional resources, ie no images or external style sheets, and is ready to be published. The document needs to be somewhere publicly available on the web (github.io, personal web server, etc).
