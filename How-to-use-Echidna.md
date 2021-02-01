@@ -11,50 +11,46 @@ Every publication needs to point to the Working Group decision to publish, per t
 
 The publication system works using [UTC](http://www.timeanddate.com/time/aboututc.html) (GMT/Zulu)-time. As such, the date of your document MUST match the UTC date.
 
-Two options are available to send a request to Echidna. You can either submit a URL/manifest *or* a TAR file.
+Two options are available to send a request to Echidna. You can either submit a URL/manifest *or* a TAR file. Depending on the environment the request is submitted from (CI or not), the authentication method varies:
+
+|          | token (CI only) | W3C credentials |
+| :---     |    :----:       |    :---:        |
+| URL      | ✔               | ✘               |
+| manifest | ✔               | ✘               |
+| tar      | ✔               | ✔               |
+
+
 
 ## URL or manifest
 
-To use the automated publication workflow system, you first need to get a token associated with a specification. Ask your team contact to [generate a token](https://github.com/w3c/echidna/wiki/Token-creation) for your specification. 
+**This method is only available in a continuous integration context (GitHub Actions or travis-ci).**
 
-Once you have a document, a Group decision, and a token, you can submit your document via a `POST`:
-```
-curl 'https://labs.w3.org/echidna/api/request' --data 'url=<documentUrl>&decision=<decisionUrl>&token=<token>'
-```
+You first need to get a token associated with a specification. Ask your team contact to [generate a token](https://github.com/w3c/echidna/wiki/Token-creation) for your specification.
 
-You may also want to publish a compound document (you must, if you wish to include images or other resources). If that's the case, you can submit a [manifest](https://github.com/w3c/echidna/wiki/Preparing-your-document#manifest-file) instead of an html page. The documents **not** starting with '<' will be considered as manifests.
-Note: the first file listed in the manifest will be renamed `Overview.html`.
+Once you have your token, you can [configure your repository](https://github.com/w3c/echidna/wiki/Setting-up-Echidna-as-a-GitHub-hook) to trigger the request after each commit.
 
-The `POST` will return a unique identifier you can use to get the status of the request.
-
-## Using Echidna publication without CURL
-
-If you don't use curl, you may use an online tool such as [apirequest.io](https://www.apirequest.io/).
-Just fill in the online form using the POST command with URL 
-'https://labs.w3.org/echidna/api/request'
-and the following 3 parameters:  (url =<documentUrl>, decision=<decisionUrl>, token=<token>)
-
-Another alternative is to use an Addon Browser:
-
-1. For Firefox '[http Requester](https://addons.mozilla.org/fr/firefox/addon/httprequester/)'
-2. for  Chrome '[Request Maker](http://requestmaker.com/)'
-
-Both Addons Browser are command line with the URL + the 3 parameters (url, decision et token). 
+In the CI logs, the `POST` will return a unique identifier you can use to get the status of the request.
 
 ## TAR file
 
 You can also send a TAR file directly to Echidna. Its contents will be extracted on the server ([read more](https://github.com/w3c/echidna/wiki/Preparing-your-document#tar-file)):
+
+Command to run if you are using your W3C credentials to authenticate:
 ```
 curl 'https://labs.w3.org/echidna/api/request' --user '<username>:<password>' -F "tar=@/some/path/spec.tar" -F "decision=<decisionUrl>"
 ```
-**Note**: If you want to submit a tar to Echidna, the request must be authenticated with your `<username>` and `<password>`. You must also be participating in the group delivering the specification.
+or with the token:
+```
+curl 'https://labs.w3.org/echidna/api/request' -F "tar=@/some/path/spec.tar" -F "token=<token>" -F "decision=<decisionUrl>"
+```
+
+**Note**: If you are authenticating with the W3C credentials, Echidna will check that you are participating in the group delivering the specification.
 
 Like the previous method, the `POST` will return a unique identifier **if** the request has been correctly authenticated.
 
 ## Optional parameters
 
 The following parameters are optional to the `POST`:
-* editorial CR updates (`editorial=true`)
 * send notifications to other email addresses (`cc=foo@bar.com,foo1@bar1.com`)
 
 
