@@ -32,7 +32,7 @@ You can send the TAR file directly to Echidna (useful when you can't publish tha
 # using the W3C credentials
 curl 'https://labs.w3.org/echidna/api/request' --user '<username>:<password>' -F "tar=@/some/path/spec.tar" -F "decision=<decisionUrl>"
 
-# or using the publication token
+# or using the publication token from GitHub Actions or travis-ci
 curl 'https://labs.w3.org/echidna/api/request' -F "tar=@/some/path/spec.tar" -F "token=<token>" -F "decision=<decisionUrl>"
 ```
 
