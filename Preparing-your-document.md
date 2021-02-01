@@ -1,10 +1,12 @@
-Echidna will automatically fetch the _source of the specification_ link given during the token registration step by the Team Contact. It expects to retrieve one of the three possible resources:
+Echidna expects to retrieve one of the three possible resources:
 
+1. A [tar file](https://en.wikipedia.org/wiki/Tar_(computing)), containing at least an HTML5 document named `Overview.html`
 1. A staged HTML5 document, which will handed down to the checkers before publication
-1. A [tar file](https://en.wikipedia.org/wiki/Tar_(computing)), containing at least a HTML5 document named `Overview.html`
 1. A manifest file (anything that does *not* start with `<` will be considered a manifest file)
 
 (Manifest detection assumes that a valid HTML5 document has a *doctype* at the very beginning, so Echidna looks at the first character and checks if it's a `<` or not, to distinguish those two cases.)
+
+*Note*: The last two options can only be used in a continuous integration environment (GitHub Actions and travis-ci)
 
 ## Staged HTML5 document
 
@@ -14,7 +16,7 @@ Only the HTML document will get published if the checkers are happy.
 
 ## TAR file
 
-If your specification consists of more than one file, you can send a TAR file to Echidna containing at least the document named _Overview.html_ at its root.
+You can also send a TAR file to Echidna containing _at least_ the document named _Overview.html_ at its root.
 ```
 foobar.tar
 ├── Overview.html
@@ -43,19 +45,19 @@ tar cvf /tmp/foobar.tar Overview.html
 ```
 If you need to create a tar containing multiple files:
 ```
-tar cvf /tmp/foobar.tar <file1> <file2> ...
+tar cvf /tmp/foobar.tar Overview.html <file1> <file2> ...
 ```
 
 ## Manifest file
 
-When your specification does make use of additional resources, ie images or external style sheets. Echidna is expected to download all of the additional resources listed in the manifest and publish them all.
+When your specification does make use of additional resources, i.e. images or external style sheets. Echidna is expected to download all of the additional resources listed in the manifest and publish them all.
 
-The manifest file is simply a list of the resources needed to publish your document, one line per resource.
+The manifest file is simply a list of the resources needed to publish your document, one line per resource. Like the "Staged HTML5 document" method, the manifest should be publicly available on the web.
 
 Notes:
 - Use `# ...` to comment part of a line, it will be ignored by the parser
-- if the link contains a whitespace, use the spec-generator tool (see below)
-- otherwise it will be a relative link to be fetched and published
+- if the resource contains a whitespace, the [spec-generator](https://labs.w3.org/spec-generator/) will process the file (see below)
+- otherwise it will be a relative resource to be fetched and published
 
 It is **important** to note that the first line in your manifest will be treated as the entry file into your specification. Its name is not relevant (it will be renamed `Overview.html` by the system before publication).
 
