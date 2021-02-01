@@ -13,11 +13,10 @@ The publication system works using [UTC](http://www.timeanddate.com/time/aboutut
 
 Two options are available to send a request to Echidna. You can either submit a URL/manifest *or* a TAR file. Depending on the environment the request is submitted from (CI or not), the authentication method varies:
 
-|          | token (CI only) | W3C credentials |
-| :---     |    :----:       |    :---:        |
-| URL      | ✔               | ✘               |
-| manifest | ✔               | ✘               |
-| tar      | ✔               | ✔               |
+|              | token (CI only) | W3C credentials |
+| :---         |    :----:       |    :---:        |
+| URL/manifest | ✔               | ✘               |
+| tar          | ✔               | ✔               |
 
 
 
