@@ -16,11 +16,7 @@ In order to publish your document using the new process, you need to get consens
 
 The chair will generally put out a Call for Consensus (CFC), which can take about 1 week. 
 
-Once you get approval (or the CFC), keep the URL handy 'cause you will need it later to actually publish! 
-
-## The Token
-
-You will need to get a token for your spec from the W3C. You can request the token while you are waiting for WG consensus through the CFC (see above)! See [this page](https://github.com/w3c/echidna/wiki/Token-creation) for what you actually need to do.
+Once you get approval (or the CFC), keep the URL handy 'cause you will need it later to actually publish!
 
 ## The Editor IDs
 
@@ -39,8 +35,12 @@ editors: [{
 
 ## Actually publishing
 
-Welcome back! now that you have all the things above, you can finally proceed to publishing.
+### using travis-ci or GitHub Actions
 
+If you want to submit a request to Echidna after each commit, you can configure travis-ci or Github Actions to take care of it.
+
+You will need to get a token for your spec from the W3C team. See [this page](https://github.com/w3c/echidna/wiki/Token-creation) for what you actually need to do.
+You will also need to create a manifest:
 1. Go to the root directory where your spec is and make a config file for your spec. It can take the name you want. As an example, let's call it ECHIDNA.
 
    ```BASH 
@@ -68,24 +68,17 @@ Welcome back! now that you have all the things above, you can finally proceed to
 
    https://labs.w3.org/spec-generator/?type=respec&url=https://w3c.github.io/linkToYourSpec/%3FspecStatus%3DWD%26shortName%3DtheShortName
 
-5. Ok! now run the following using curl. You will need:
+Once you are sure your document passes pubrules, you are ready to configure the [CI of your repository](https://github.com/w3c/echidna/wiki/Setting-up-Echidna-as-a-GitHub-hook).
 
-   * `url=`: the URL to your echidna config on GitHub.
-    Note: provide the URL of the actual manifest, not the GitHub HTML view of it.
-    Example: Use https://w3c.github.io/YourSpecName/ECHIDNA rather than https://github.com/w3c/YourSpecName/ECHIDNA
-   * `decision=`: URL to the working group decision on a w3c mailing list.
-   * `token=` the token you got from the W3C. 
-   * `editorial=`: optional parameter only used for CR updates. It specifies if the new CR has editorial changes only or if there are substantive changes, thus requiring a new director's approval and call for exclusion → `true` if it's editorial only (default value `false).
- 
-   Got 'em? Good! now replace all the bits below... 
+### by submitting a tar
 
-   ```bash
-   curl 'https://labs.w3.org/echidna/api/request' --data 'url=<echidnaConfigURL>&decision=<decisionUrlOnMailingList>&token=<W3Ctoken>'
-   ```
+If you don't want to rely on travis-ci or GitHub Actions, you can use the tar method to publish to Echidna.
+You will first need to prepare a [tar of your specification](https://github.com/w3c/echidna/wiki/Preparing-your-document#tar-file) (including all the resources needed). Note, that you will need to submit your document to [spec-generator](https://labs.w3.org/spec-generator/) first as Echidna will not know how to deal with a respec source document with the tar method.
 
-   Finally, once you do that, you can check if your document actually got published by going to the [TR-Notification list](https://lists.w3.org/Archives/Public/public-tr-notifications/). If something went wrong, it will tell you what happened (and hopefully what you need to fix!). 
-
-   Otherwise, you should see success! If successful, your Working Draft should now be on /TR/.
-
+Once you have the tar ready, you can submit it with the following command:
+```
+# using the W3C credentials
+curl 'https://labs.w3.org/echidna/api/request' --user '<username>:<password>' -F "tar=@/some/path/spec.tar" -F "decision=<decisionUrl>"
+```
 
 
