@@ -23,7 +23,4 @@ Here are some projects and tools related to Echidna you might be interested in:
 * Generators (see the [Spec Generator](https://github.com/w3c/spec-generator) for Echidna):
  * [ReSpec](http://www.w3.org/respec/)
  * [Bikeshed](https://api.csswg.org/bikeshed/)
-* [LinkChecker](https://github.com/halindrome/linkchecker)
-* [w3c-validate](https://github.com/busbud/w3c-validate)
-* [w3cjs](https://github.com/thomasdavis/w3cjs)
-* [Tenon](http://www.tenon.io/documentation/)
+* [spec-prod](https://github.com/w3c/spec-prod)
