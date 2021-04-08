@@ -97,7 +97,8 @@ Like the previous method, the `POST` will return a unique identifier **if** the 
 ### Optional parameters
 
 The following parameters are optional to the `POST`:
-* send notifications to other email addresses (`cc=foo@bar.com,foo1@bar1.com`)
+* `cc`: send notifications to other email addresses, e.g. `cc=foo@bar.com,foo1@bar1.com`
+* `annotation`: annotate a request to help identify the document submitted, e.g. `annotation=html`
 
 
 # Result of the request
