@@ -25,7 +25,7 @@ Examples:
 
 ## Draft announcement to the members
 
-Once the transition is approved, you will need to send the draft transition to `w3t-comm@w3.org`. After a careful review of the draft, the Communication team will approve it by commenting on the GitHub issue 'Draft transition approved.'.
+Once the transition is approved, you will need to send the draft transition to `w3t-comm@w3.org`. After a careful review of the draft, the Communication team will approve it by commenting on the GitHub issue 'draft transition received.'.
 
 ## Before publishing a CR in Echidna
 
