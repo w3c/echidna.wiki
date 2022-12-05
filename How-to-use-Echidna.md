@@ -90,7 +90,9 @@ or with the token:
 curl 'https://labs.w3.org/echidna/api/request' -F "tar=@/some/path/spec.tar" -F "token=<token>" -F "decision=<decisionUrl>"
 ```
 
-**Note**: If you are authenticating with the W3C credentials, Echidna will check that you are participating in the group delivering the specification.
+**Note**: 
+1. If you are authenticating with the W3C credentials, Echidna will check that you are participating in the group delivering the specification.
+2. Please make sure you're not using "curl --anyauth" in command nor config `--anyauth` in your CURL client.
 
 Like the previous method, the `POST` will return a unique identifier **if** the request has been correctly authenticated.
 
