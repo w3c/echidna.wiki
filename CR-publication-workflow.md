@@ -29,7 +29,7 @@ Once the transition is approved, you will need to send the draft transition to `
 
 ## Before publishing a CR in Echidna
 
-If your specification is on GitHub and the repository was configured to [[publish a WD/Note after each commit via a webhook|Setting-up-Echidna-as-a-GitHub-hook]], you may want to disable travis from your repository settings to avoid publishing a new WD after your next commit. You can re-enable it later if you are planning to publish regular CR with editorial updates.
+If your specification is on GitHub and the repository was configured to [[publish a WD/Note after each commit via a webhook|Setting-up-Echidna-as-a-GitHub-hook]], you may want to disable GitHub Actions from your repository settings to avoid publishing a new WD after your next commit. You can re-enable it later if you are planning to publish regular CR with editorial updates.
 
 If you are relying on a [[manifest|Preparing-your-document#manifest-file]] based on ReSpec, you will also have to switch the status from `specStatus=WD` to `specStatus=CR` so spec-generator can generate the Candidate Recommendation.
 
