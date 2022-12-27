@@ -69,7 +69,7 @@ Two options are available to send a request to Echidna. You can either submit a 
 
 ### URL or manifest
 
-**This method is only available in a continuous integration context (GitHub Actions or travis-ci).**
+**This method is only available in a continuous integration context (GitHub Actions).**
 
 You first need to get a token associated with a specification. Ask your team contact to [generate a token](https://github.com/w3c/echidna/wiki/Token-creation) for your specification.
 
