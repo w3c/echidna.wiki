@@ -35,44 +35,15 @@ editors: [{
 
 ## Actually publishing
 
-### using travis-ci or GitHub Actions
+### using spec-prod GitHub Actions
 
-If you want to submit a request to Echidna after each commit, you can configure travis-ci or Github Actions to take care of it.
+If you want to submit a request to Echidna after each commit, you can configure Github Actions to take care of it.
 
-You will need to get a token for your spec from the W3C team. See [this page](https://github.com/w3c/echidna/wiki/Token-creation) for what you actually need to do.
-You will also need to create a manifest:
-1. Go to the root directory where your spec is and make a config file for your spec. It can take the name you want. As an example, let's call it ECHIDNA.
-
-   ```BASH 
-   touch ECHIDNA
-   ```
-
-2. In ECHIDNA, you need to list the main spec file and any dependent images or other files. For example:
-
-   ```TEXT 
-   # ECHIDNA configuration
-   index.html?specStatus=WD&shortName=appmanifest respec
-   images/manifest-src-directive.svg
-   ```
-
-3. Save it, and push that back to your [gh-pages branch](http://w3c.github.io/specs.html) on GitHub. 
-
-   ```BASH
-   git checkout gh-pages
-   git add ECHIDNA
-   git commit -m "Echidna config" ECHIDNA
-   git push
-   ```
-
-4. Run your spec over the [new PubRules](https://labs.w3.org/pubrules/) and fix all the errors. PubRules won't accept a raw ReSpec document, so you can basically modify the following to suit your document: 
-
-   https://labs.w3.org/spec-generator/?type=respec&url=https://w3c.github.io/linkToYourSpec/%3FspecStatus%3DWD%26shortName%3DtheShortName
-
-Once you are sure your document passes pubrules, you are ready to configure the [CI of your repository](https://github.com/w3c/echidna/wiki/Setting-up-Echidna-as-a-GitHub-hook).
+[spec-prod](https://github.com/w3c/spec-prod), a Github Action integrates Echidna, is highly recommended to automatically generate TR documents and publish them.
 
 ### or by submitting a tar
 
-If you don't want to rely on travis-ci or GitHub Actions, you can use the tar method to publish to Echidna.
+If you don't want to rely on GitHub Actions, you can use the tar method to publish to Echidna.
 You will first need to prepare a [tar of your specification](https://github.com/w3c/echidna/wiki/Preparing-your-document#tar-file) (including all the resources needed). Note, that you will need to submit your document to [spec-generator](https://labs.w3.org/spec-generator/) first as Echidna will not know how to deal with a respec source document with the tar method.
 
 Once you have the tar ready, you can submit it with the following command:
