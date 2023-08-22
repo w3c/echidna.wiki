@@ -126,8 +126,8 @@ curl 'https://labs.w3.org/echidna/api/request' --data 'url=<URL>&decision=<DEC>&
 With a dry run, the document is *not* published, and *no* e-mail notification is sent: the only way to check results is then via [the `status` method](#apistatus) of the API.
 
 # Current limitations
-- only Candidate Recommendations (Snapshots and Drafts), Recommendations with candidate amendments, ordinary Working Drafts and Notes
-- previous version must be a FPWD, CR, REC, WD or Note
+- only Candidate Recommendations (Snapshots and Drafts), Recommendations with candidate amendments, ordinary Working Drafts, Notes and Draft Registries
+- previous version must be a FPWD, CR, REC, WD, Note or DRY
 - only documents using the HTML5 format (no HTML4 or XHTML 1 documents)
 - no change of WG or shortname
 - for CR Snapshots publications, a transition request can be used for one and only one CR. Indeed, Echidna processes a document one by one and after a CR is published, it closes the transition request issue, which then cannot be reused for other documents
