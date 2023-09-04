@@ -1,6 +1,6 @@
 The automated publication workflow requires a token associated with the specification you want to publish. Send an email to your team contact or your chair if you need a token.
 
-Team contacts and chairs can use a [form](https://www.w3.org/Web/publications/register) to request a token.
+Team contacts and chairs can use a [form](https://www.w3.org/publications/token-register/) to request a token.
 
 **NOTE**: the token is meant to be private, and only shared among the Working Group participants.
 
