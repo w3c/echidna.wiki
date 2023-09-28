@@ -85,7 +85,7 @@ Command to run if you are using your W3C credentials to authenticate:
 ```
 curl 'https://labs.w3.org/echidna/api/request' --user '<username>:<password>' -F "tar=@/some/path/spec.tar" -F "decision=<decisionUrl>"
 ```
-or with the token:
+or with the token (only works from a GitHub Action):
 ```
 curl 'https://labs.w3.org/echidna/api/request' -F "tar=@/some/path/spec.tar" -F "token=<token>" -F "decision=<decisionUrl>"
 ```
