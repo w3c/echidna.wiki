@@ -9,7 +9,7 @@ In fact, you are encouraged to do that. That way, you might save yourself some t
 [`https://labs.w3.org/pubrules/`](https://labs.w3.org/pubrules/)
 
 #### Can I publish a <abbr title="First public working draft">FPWD</abbr> with Echidna? A <abbr title="Recommendation">REC</abbr>?
-No and no. At this early stage, Echidna can handle only <abbr title="Working draft">WD</abbr>s and Notes. The system will be extended to support other types of specs soon. The FPWD still has to be published *manually*, but after that, subsequent revisions of the draft can be submitted to Echidna.
+No and yes. Echidna can handle only <abbr title="Working draft">WD</abbr>s, Notes, <abbr title="Candidate Recommendation Draft">CRD</abbr>, <abbr title="Candidate Recommendation Snapshot">CRS</abbr>, <abbr title="Draft Registry">DRY</abbr> and updated Recommendations. The FPWD still has to be published *manually*, but after that, subsequent revisions of the draft can be submitted to Echidna.
 
 #### Can I publish a document that is written in HTML 4.01 or XHTML 1.x?
 No. Only HTML5 documents are supported (both HTML and XML syntax).
